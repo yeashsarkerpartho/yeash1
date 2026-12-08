@@ -1,5 +1,30 @@
 [
     {
+        "id": "6b13b81de2348f9b2e8cabdd",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Action",
+            "Romance",
+            "Drama"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/w9yI1qXn3yPzQeAr72Y6QZeHZ5z.jpg",
+        "releaseDate": "16-10-2026",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/w9yI1qXn3yPzQeAr72Y6QZeHZ5z.jpg",
+        "status": "on",
+        "storyline": "After years apart, two people reunite for a fresh start. A story of deep emotion, romance, and action about love that endures and a reunion destined to happen.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6b13b81de2348f9b2e8cabdd",
+        "title": "DeSu7 (2026)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "6b12d902e2348f9b2e8c89a3",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -676,30 +701,6 @@
         }
     },
     {
-        "id": "6a3bf7eb93aed050e8d802dd",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Family",
-            "Mystery"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8kDRU8m2hLlSaDyFb85GbrVSF4X.jpg",
-        "releaseDate": "29-05-2026",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8kDRU8m2hLlSaDyFb85GbrVSF4X.jpg",
-        "status": "on",
-        "storyline": "In a zamindar household, a watchful aunt becomes the quiet witness to a mystery that slowly exposes injustice.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6a3bf7eb93aed050e8d802dd",
-        "title": "Phool Pishi O Edward (2026)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "6a38096556fbc540abcd412a",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -718,6 +719,30 @@
         "storyline": "An emotionally layered drama about memory, legacy, and the cost of love, set against the haunting world of music and cinema.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6a38096556fbc540abcd412a",
         "title": "Abhhiman (2026)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "6a3bf7eb93aed050e8d802dd",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Family",
+            "Mystery"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8kDRU8m2hLlSaDyFb85GbrVSF4X.jpg",
+        "releaseDate": "29-05-2026",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8kDRU8m2hLlSaDyFb85GbrVSF4X.jpg",
+        "status": "on",
+        "storyline": "In a zamindar household, a watchful aunt becomes the quiet witness to a mystery that slowly exposes injustice.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6a3bf7eb93aed050e8d802dd",
+        "title": "Phool Pishi O Edward (2026)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -872,6 +897,30 @@
         }
     },
     {
+        "id": "6a2184751269be484f8d7ebb",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Drama",
+            "Romance"
+        ],
+        "imdbRating": "2",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xG1F7HdGhCA6YV2J4EIW5x7MyzO.jpg",
+        "releaseDate": "29-05-2015",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xG1F7HdGhCA6YV2J4EIW5x7MyzO.jpg",
+        "status": "on",
+        "storyline": "This is a movie that exposes the not-so picture-perfect Family Album...a hilarious and sad and eccentric concoction of the truth.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6a2184751269be484f8d7ebb",
+        "title": "Family Album (2015)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "6a2184b21269be484f8d7f22",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -912,30 +961,6 @@
         "storyline": "With the assistance of a psychiatrist, an acclaimed filmmaker struggles to come to terms with a mysterious romantic trauma.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6a2184f11269be484f8d7fa2",
         "title": "Mandobasar Golpo (2017)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "6a2184751269be484f8d7ebb",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Drama",
-            "Romance"
-        ],
-        "imdbRating": "2",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xG1F7HdGhCA6YV2J4EIW5x7MyzO.jpg",
-        "releaseDate": "29-05-2015",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xG1F7HdGhCA6YV2J4EIW5x7MyzO.jpg",
-        "status": "on",
-        "storyline": "This is a movie that exposes the not-so picture-perfect Family Album...a hilarious and sad and eccentric concoction of the truth.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6a2184751269be484f8d7ebb",
-        "title": "Family Album (2015)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -1084,30 +1109,6 @@
         }
     },
     {
-        "id": "6282dd735def824ee88f4f76",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Mystery",
-            "Romance"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aGTP1JzBBi72Qk1MoMeFJMSKjHJ.jpg",
-        "releaseDate": "01-01-2016",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aGTP1JzBBi72Qk1MoMeFJMSKjHJ.jpg",
-        "status": "on",
-        "storyline": "It's a romantic drama with colourful characters and hint of mystery typical of Saradindu Bandyopadhyay. The film revolves around the story of a thief played by Abir Chatterjee.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6282dd735def824ee88f4f76",
-        "title": "Monchora (2016)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "6a1c5dfab4bf84e5c32d9fb6",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -1125,6 +1126,30 @@
         "storyline": "A mother, struggling with loneliness in London, defies expectations by starting her own food business, proving that it's never too late to chase your dreams - even when your family stands in the way.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6a1c5dfab4bf84e5c32d9fb6",
         "title": "Annapurna (2025)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "6282dd735def824ee88f4f76",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Mystery",
+            "Romance"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aGTP1JzBBi72Qk1MoMeFJMSKjHJ.jpg",
+        "releaseDate": "01-01-2016",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aGTP1JzBBi72Qk1MoMeFJMSKjHJ.jpg",
+        "status": "on",
+        "storyline": "It's a romantic drama with colourful characters and hint of mystery typical of Saradindu Bandyopadhyay. The film revolves around the story of a thief played by Abir Chatterjee.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6282dd735def824ee88f4f76",
+        "title": "Monchora (2016)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -1326,31 +1351,6 @@
         }
     },
     {
-        "id": "62f9dc06c8e612e248cee914",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Action",
-            "Adventure",
-            "Mystery"
-        ],
-        "imdbRating": "5.5",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/knxbV5HdbJ6jyd0y312xOmW6Rik.jpg",
-        "releaseDate": "04-08-2017",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/knxbV5HdbJ6jyd0y312xOmW6Rik.jpg",
-        "status": "on",
-        "storyline": "Kumar discovers a puzzle engraved in a human skull. The skull was stored by his grandfather long ago. Unable to solve the puzzle he consults with his close friend Bimal to find out the secret behind it. Bimal is adventurous and also a professor of Anthropometry. They solve the puzzle and realise that this is nothing but a clue of hidden Tibetan treasure which is concealed in an undisclosed spot in a dense jungles of Neora Valley. By this time Bimal's elder brother, Hiranmoy is Kidnapped by some unknown group. Bimal and Kumar together start an adventure to recover the treasure and rescue Hiranmoy but one Karali is also in a hunt for this treasure. Karali is ruthless and dare to capture it at any cost.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62f9dc06c8e612e248cee914",
-        "title": "Jawker Dhan (2017)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "6a1931833864f1af3365750d",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -1376,24 +1376,24 @@
         }
     },
     {
-        "id": "6282de1887f6853b4114cb38",
+        "id": "62f9dc06c8e612e248cee914",
         "category": "Indian Bangla",
         "director": "Unknown",
         "genre": [
-            "Romance",
-            "Drama",
-            "Science Fiction"
+            "Action",
+            "Adventure",
+            "Mystery"
         ],
-        "imdbRating": "7",
+        "imdbRating": "5.5",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aX2MPX3uGGHDdtG6guXtBm22QSH.jpg",
-        "releaseDate": "14-02-2020",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aX2MPX3uGGHDdtG6guXtBm22QSH.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/knxbV5HdbJ6jyd0y312xOmW6Rik.jpg",
+        "releaseDate": "04-08-2017",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/knxbV5HdbJ6jyd0y312xOmW6Rik.jpg",
         "status": "on",
-        "storyline": "Two people whose love is a force that can never be changed, no matter how much its surroundings may change. A unique take on the timelessness of romance.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6282de1887f6853b4114cb38",
-        "title": "Love Aaj Kal Porshu (2020)",
+        "storyline": "Kumar discovers a puzzle engraved in a human skull. The skull was stored by his grandfather long ago. Unable to solve the puzzle he consults with his close friend Bimal to find out the secret behind it. Bimal is adventurous and also a professor of Anthropometry. They solve the puzzle and realise that this is nothing but a clue of hidden Tibetan treasure which is concealed in an undisclosed spot in a dense jungles of Neora Valley. By this time Bimal's elder brother, Hiranmoy is Kidnapped by some unknown group. Bimal and Kumar together start an adventure to recover the treasure and rescue Hiranmoy but one Karali is also in a hunt for this treasure. Karali is ruthless and dare to capture it at any cost.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62f9dc06c8e612e248cee914",
+        "title": "Jawker Dhan (2017)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -1418,6 +1418,31 @@
         "storyline": "A young woman falls in love with the man of her dreams and the couple decides to getting married. However, an unfortunate accident paralyses their lives forever.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6a1825c7b3ee7778d8de0e99",
         "title": "Priyotama (2006)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "6282de1887f6853b4114cb38",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Romance",
+            "Drama",
+            "Science Fiction"
+        ],
+        "imdbRating": "7",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aX2MPX3uGGHDdtG6guXtBm22QSH.jpg",
+        "releaseDate": "14-02-2020",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aX2MPX3uGGHDdtG6guXtBm22QSH.jpg",
+        "status": "on",
+        "storyline": "Two people whose love is a force that can never be changed, no matter how much its surroundings may change. A unique take on the timelessness of romance.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6282de1887f6853b4114cb38",
+        "title": "Love Aaj Kal Porshu (2020)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -1782,29 +1807,6 @@
         }
     },
     {
-        "id": "69da341dad6e5f7e9f5ff337",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Mystery"
-        ],
-        "imdbRating": "7.9",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4TBPQYszjzj6UKoXyZk4ooURlYq.jpg",
-        "releaseDate": "27-12-1974",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4TBPQYszjzj6UKoXyZk4ooURlYq.jpg",
-        "status": "on",
-        "storyline": "A young boy becomes a target for crooks, after he claims to remember his past life and mentions precious jewels in a golden fortress.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/69da341dad6e5f7e9f5ff337",
-        "title": "The Golden Fortress (1974)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "69da3410ad6e5f7e9f5ff309",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -1823,6 +1825,29 @@
         "storyline": "A married couple discover a dead body with a suitcase of cash in their house and get entangled in a web of crime involving politicians, police and cold-blooded killers. Can they dispose of the corpse and get out of this mess?",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/69da3410ad6e5f7e9f5ff309",
         "title": "Bhaggyo Lokkhi (2025)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "69da341dad6e5f7e9f5ff337",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Mystery"
+        ],
+        "imdbRating": "7.9",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4TBPQYszjzj6UKoXyZk4ooURlYq.jpg",
+        "releaseDate": "27-12-1974",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4TBPQYszjzj6UKoXyZk4ooURlYq.jpg",
+        "status": "on",
+        "storyline": "A young boy becomes a target for crooks, after he claims to remember his past life and mentions precious jewels in a golden fortress.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/69da341dad6e5f7e9f5ff337",
+        "title": "The Golden Fortress (1974)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -2069,30 +2094,6 @@
         }
     },
     {
-        "id": "68f22c3c8d5f1d2bf1a598f0",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Drama",
-            "Family"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tdSnkXDA6CMF40aq4CGkyf7GWzp.jpg",
-        "releaseDate": "25-04-2025",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tdSnkXDA6CMF40aq4CGkyf7GWzp.jpg",
-        "status": "on",
-        "storyline": "Jaya Sen's life falls apart after her husband's death, leaving her battling illness and a deteriorating mind. Her son, Joy, sacrifices his dreams to care for her. Their world takes a hopeful turn when Aditi, a city writer, enters their lives. However, their peace is threatened by the sinister Trilok Halder, whose dark ambitions aim to destroy their happiness once again. As danger looms, Joy fights desperately to protect his mother and restore their lost peace.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/68f22c3c8d5f1d2bf1a598f0",
-        "title": "Aarii (2025)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "68f22a91f4c3cdd9f3e3c18f",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -2118,23 +2119,23 @@
         }
     },
     {
-        "id": "68ea69d84b8951e98e970450",
+        "id": "68f22c3c8d5f1d2bf1a598f0",
         "category": "Indian Bangla",
         "director": "Unknown",
         "genre": [
             "Drama",
-            "Romance"
+            "Family"
         ],
-        "imdbRating": "6.2",
+        "imdbRating": "0",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AfHR9Kki0KtUGphQ1W7Iyy61sS0.jpg",
-        "releaseDate": "25-10-2004",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AfHR9Kki0KtUGphQ1W7Iyy61sS0.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tdSnkXDA6CMF40aq4CGkyf7GWzp.jpg",
+        "releaseDate": "25-04-2025",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tdSnkXDA6CMF40aq4CGkyf7GWzp.jpg",
         "status": "on",
-        "storyline": "Mina narrates the story to the audience. She is no more and her husband stays with their son in Singapore. They have no contact with her family as she had married against her family's wish.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/68ea69d84b8951e98e970450",
-        "title": "Bandhan (2004)",
+        "storyline": "Jaya Sen's life falls apart after her husband's death, leaving her battling illness and a deteriorating mind. Her son, Joy, sacrifices his dreams to care for her. Their world takes a hopeful turn when Aditi, a city writer, enters their lives. However, their peace is threatened by the sinister Trilok Halder, whose dark ambitions aim to destroy their happiness once again. As danger looms, Joy fights desperately to protect his mother and restore their lost peace.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/68f22c3c8d5f1d2bf1a598f0",
+        "title": "Aarii (2025)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -2167,6 +2168,30 @@
         }
     },
     {
+        "id": "68ea69d84b8951e98e970450",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Drama",
+            "Romance"
+        ],
+        "imdbRating": "6.2",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AfHR9Kki0KtUGphQ1W7Iyy61sS0.jpg",
+        "releaseDate": "25-10-2004",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AfHR9Kki0KtUGphQ1W7Iyy61sS0.jpg",
+        "status": "on",
+        "storyline": "Mina narrates the story to the audience. She is no more and her husband stays with their son in Singapore. They have no contact with her family as she had married against her family's wish.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/68ea69d84b8951e98e970450",
+        "title": "Bandhan (2004)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "68ea20f3c8e748de9c78b779",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -2184,29 +2209,6 @@
         "storyline": "In Puratawn, Ritika and Rajeev visit her ancestral house in Konnagar (in West Bengal’s Hooghly district) to attend her mother's 80th birthday celebration, only to discover her mother's deteriorating mental state, forcing Ritika to confront this difficult reality and its permanence.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/68ea20f3c8e748de9c78b779",
         "title": "Puratawn (2025)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "68d947ceebada30dbe4744d6",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Drama"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/n0QLxuwbutsUbmU4TtqPn1hMqS1.jpg",
-        "releaseDate": "12-09-2025",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/n0QLxuwbutsUbmU4TtqPn1hMqS1.jpg",
-        "status": "on",
-        "storyline": "Two sisters Sudipa and Sukanya are reunited after 10 years due to their father's illness. The reunion takes a shocking turn when Sudipa discovers her younger sister, Sukanya, is now married to her ex-husband, Surojit.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/68d947ceebada30dbe4744d6",
-        "title": "Kanya (2025)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -2239,6 +2241,29 @@
         }
     },
     {
+        "id": "68d947ceebada30dbe4744d6",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Drama"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/n0QLxuwbutsUbmU4TtqPn1hMqS1.jpg",
+        "releaseDate": "12-09-2025",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/n0QLxuwbutsUbmU4TtqPn1hMqS1.jpg",
+        "status": "on",
+        "storyline": "Two sisters Sudipa and Sukanya are reunited after 10 years due to their father's illness. The reunion takes a shocking turn when Sudipa discovers her younger sister, Sukanya, is now married to her ex-husband, Surojit.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/68d947ceebada30dbe4744d6",
+        "title": "Kanya (2025)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "68d94764ebada30dbe474430",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -2256,30 +2281,6 @@
         "storyline": "Tanya, a young woman with big dreams and a mysterious past, moves to Kolkata and crosses paths with Ritesh, a wealthy businessman. As their bond deepens, strange occurrences begin to unfold unknown man follows Tanya everywhere, a physically challenged stranger insists on working at her cafe, and an old woman with nowhere to go becomes part of her life. A birthday trip to Purulia takes a dark turn, unravelling secrets, betrayals, and a shocking truth that will change everything. In a web of deception and revenge, Tanya must navigate love, trust, and survival to uncover the reality behind the people around her.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/68d94764ebada30dbe474430",
         "title": "Girgiti (2025)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "68d61059ebada30dbe4638d9",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Horror",
-            "Thriller"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hLGn1bc7StYrpd9BirNkhtrm3WK.jpg",
-        "releaseDate": "26-05-2022",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hLGn1bc7StYrpd9BirNkhtrm3WK.jpg",
-        "status": "on",
-        "storyline": "Horror at Bakhrahat.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/68d61059ebada30dbe4638d9",
-        "title": "Bhoy Peyo Na (2022)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -2306,6 +2307,30 @@
         "storyline": "Months after the failed assassination attempt on President Animesh Chatterjee, investigator Pankaj Sinha and SP Sanjukta Mitra uncover a deadly plot, Mission M2, led by Munir Alam.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/68d6873aebada30dbe46673f",
         "title": "Raktabeej 2 (2025)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "68d61059ebada30dbe4638d9",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Horror",
+            "Thriller"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hLGn1bc7StYrpd9BirNkhtrm3WK.jpg",
+        "releaseDate": "26-05-2022",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hLGn1bc7StYrpd9BirNkhtrm3WK.jpg",
+        "status": "on",
+        "storyline": "Horror at Bakhrahat.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/68d61059ebada30dbe4638d9",
+        "title": "Bhoy Peyo Na (2022)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -2431,6 +2456,29 @@
         }
     },
     {
+        "id": "68b43242ebada30dbe3af60e",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Drama"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xyYyVgDXaawDvQN8ySAk6tMuQU2.jpg",
+        "releaseDate": "29-08-2025",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xyYyVgDXaawDvQN8ySAk6tMuQU2.jpg",
+        "status": "on",
+        "storyline": "After her husband's abandonment, Bela Dey reinvents herself and creates the empowering radio show Mohila Mahal, which impacts millions of women.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/68b43242ebada30dbe3af60e",
+        "title": "Bela (2025)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "68b29600ebada30dbe3a6305",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -2457,22 +2505,23 @@
         }
     },
     {
-        "id": "68b43242ebada30dbe3af60e",
+        "id": "68ab2ded8edb3a5fbbe53351",
         "category": "Indian Bangla",
         "director": "Unknown",
         "genre": [
+            "Romance",
             "Drama"
         ],
         "imdbRating": "0",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xyYyVgDXaawDvQN8ySAk6tMuQU2.jpg",
-        "releaseDate": "29-08-2025",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xyYyVgDXaawDvQN8ySAk6tMuQU2.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/koyVhH9M603mk3QVLWuLmssP1kn.jpg",
+        "releaseDate": "22-09-2023",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/koyVhH9M603mk3QVLWuLmssP1kn.jpg",
         "status": "on",
-        "storyline": "After her husband's abandonment, Bela Dey reinvents herself and creates the empowering radio show Mohila Mahal, which impacts millions of women.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/68b43242ebada30dbe3af60e",
-        "title": "Bela (2025)",
+        "storyline": "A clerk named Sourav is busy with his boring job. One day, he gets a chance to meet his soulmate, Joyeeta, in a different environment. He struggles to meet her every day at the same time. But a mishap occurs which leads them to struggle to meet forever.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/68ab2ded8edb3a5fbbe53351",
+        "title": "Kothay Tumi (2023)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -2498,30 +2547,6 @@
         "storyline": "Megh is a married person, who works as manager of a tea estate in North Sikkim. In a certain crisis he became jobless and struggles to make ends problems of his life because there are not many options for livelihood around in the hills. He fights to bring back joy into his family's life.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/68ac9a638edb3a5fbbe5d331",
         "title": "Dhumketu (2025)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "68ab2ded8edb3a5fbbe53351",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Romance",
-            "Drama"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/koyVhH9M603mk3QVLWuLmssP1kn.jpg",
-        "releaseDate": "22-09-2023",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/koyVhH9M603mk3QVLWuLmssP1kn.jpg",
-        "status": "on",
-        "storyline": "A clerk named Sourav is busy with his boring job. One day, he gets a chance to meet his soulmate, Joyeeta, in a different environment. He struggles to meet her every day at the same time. But a mishap occurs which leads them to struggle to meet forever.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/68ab2ded8edb3a5fbbe53351",
-        "title": "Kothay Tumi (2023)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -2792,6 +2817,27 @@
         }
     },
     {
+        "id": "67a746f2b1851f35bedc7a89",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1rsF3nn6szFDu6MPRXvMXszkSOR.jpg",
+        "releaseDate": "06-12-2002",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1rsF3nn6szFDu6MPRXvMXszkSOR.jpg",
+        "status": "on",
+        "storyline": "When the younger brother of the Chowdhury family falls in with the daughter of the rival Ray family, the latter goes to extreme lengths to make the former's life miserable.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67a746f2b1851f35bedc7a89",
+        "title": "Kurukshetra (2002)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "67a746f9b1851f35bedc7aa9",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -2808,27 +2854,6 @@
         "storyline": "A man evolves from seeking retributive justice to wanting peace for himself and his family.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67a746f9b1851f35bedc7aa9",
         "title": "Rehmat Ali (2010)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "67a746f2b1851f35bedc7a89",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1rsF3nn6szFDu6MPRXvMXszkSOR.jpg",
-        "releaseDate": "06-12-2002",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1rsF3nn6szFDu6MPRXvMXszkSOR.jpg",
-        "status": "on",
-        "storyline": "When the younger brother of the Chowdhury family falls in with the daughter of the rival Ray family, the latter goes to extreme lengths to make the former's life miserable.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67a746f2b1851f35bedc7a89",
-        "title": "Kurukshetra (2002)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3003,29 +3028,6 @@
         }
     },
     {
-        "id": "67555c7ba8919c414d66e3aa",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Romance"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5SD7MXkf3wcSVLgYtkZRkPsdEZk.jpg",
-        "releaseDate": "15-08-2024",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5SD7MXkf3wcSVLgYtkZRkPsdEZk.jpg",
-        "status": "on",
-        "storyline": "Babli, a chubby straight-spoken, prideful, sweet girl is escorted by Abhirup Sen, a handsome, soft-spoken, humble guy on her journey from Imphal to Dimapur. At Kolkata airport, Babli meets her school friend Jhuma Bose, a smart and attractive air hostess who has fallen for Abhirup. Will Babli and Abhi ever get together?",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67555c7ba8919c414d66e3aa",
-        "title": "Babli (2024)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "67555cdca6f679272b2d84ed",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -3051,22 +3053,22 @@
         }
     },
     {
-        "id": "67555c21a9c4f5ebdd1ed5e4",
+        "id": "67555c7ba8919c414d66e3aa",
         "category": "Indian Bangla",
         "director": "Unknown",
         "genre": [
-            "History"
+            "Romance"
         ],
         "imdbRating": "0",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jH2IygCbXOBeBf6vCMhT355ckAv.jpg",
-        "releaseDate": "19-10-2023",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jH2IygCbXOBeBf6vCMhT355ckAv.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5SD7MXkf3wcSVLgYtkZRkPsdEZk.jpg",
+        "releaseDate": "15-08-2024",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5SD7MXkf3wcSVLgYtkZRkPsdEZk.jpg",
         "status": "on",
-        "storyline": "Jatindranath Mukherjee is an Indian independence activist. He is the principal leader of the Jugantar party that is the central association of revolutionary independence activists in Bengal.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67555c21a9c4f5ebdd1ed5e4",
-        "title": "Bagha Jatin (2023)",
+        "storyline": "Babli, a chubby straight-spoken, prideful, sweet girl is escorted by Abhirup Sen, a handsome, soft-spoken, humble guy on her journey from Imphal to Dimapur. At Kolkata airport, Babli meets her school friend Jhuma Bose, a smart and attractive air hostess who has fallen for Abhirup. Will Babli and Abhi ever get together?",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67555c7ba8919c414d66e3aa",
+        "title": "Babli (2024)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3098,24 +3100,22 @@
         }
     },
     {
-        "id": "67536ae3f1df135d5ee37e53",
+        "id": "67555c21a9c4f5ebdd1ed5e4",
         "category": "Indian Bangla",
         "director": "Unknown",
         "genre": [
-            "TV Movie",
-            "Romance",
-            "Comedy"
+            "History"
         ],
-        "imdbRating": "7.5",
+        "imdbRating": "0",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bERtAuBx6TIYe9WoRqnaFiWyaww.jpg",
-        "releaseDate": "21-03-2021",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bERtAuBx6TIYe9WoRqnaFiWyaww.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jH2IygCbXOBeBf6vCMhT355ckAv.jpg",
+        "releaseDate": "19-10-2023",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jH2IygCbXOBeBf6vCMhT355ckAv.jpg",
         "status": "on",
-        "storyline": "A young man stands to inherit his grandfather’s property if he marries the girl chosen by the late grandfather. Will he fulfil his grandfather’s wish?",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67536ae3f1df135d5ee37e53",
-        "title": "Ballygunger Bor Barishaler Bou (2021)",
+        "storyline": "Jatindranath Mukherjee is an Indian independence activist. He is the principal leader of the Jugantar party that is the central association of revolutionary independence activists in Bengal.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67555c21a9c4f5ebdd1ed5e4",
+        "title": "Bagha Jatin (2023)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3140,6 +3140,31 @@
         "storyline": "A Bengali boy lives in London with his British girlfriend without his parent's knowledge. But when the parents unexpectedly land in London, a comedy of errors begins.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67536c0da8919c414d64b464",
         "title": "Ogo Bideshini (2022)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "67536ae3f1df135d5ee37e53",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "TV Movie",
+            "Romance",
+            "Comedy"
+        ],
+        "imdbRating": "7.5",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bERtAuBx6TIYe9WoRqnaFiWyaww.jpg",
+        "releaseDate": "21-03-2021",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bERtAuBx6TIYe9WoRqnaFiWyaww.jpg",
+        "status": "on",
+        "storyline": "A young man stands to inherit his grandfather’s property if he marries the girl chosen by the late grandfather. Will he fulfil his grandfather’s wish?",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67536ae3f1df135d5ee37e53",
+        "title": "Ballygunger Bor Barishaler Bou (2021)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3193,29 +3218,6 @@
         }
     },
     {
-        "id": "675361d11569602e701ec76a",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Drama"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xk6mNgpG68fsJMlDSpfRmUez053.jpg",
-        "releaseDate": "29-07-2022",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xk6mNgpG68fsJMlDSpfRmUez053.jpg",
-        "status": "on",
-        "storyline": "A Science teacher in a Christian missionary school is suspended and imprisoned as he refuses to teach the Bible’s Genesis before Darwinian Evolution. As two stalwarts, Reverend Basanta Kumar Chatterjee and Anton De Souza, face each other in court for the trial, a Hindu fundamentalist politician uses the issue for his gain",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/675361d11569602e701ec76a",
-        "title": "A Holy Conspiracy (2022)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "675361311569602e701ec752",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -3232,6 +3234,29 @@
         "storyline": "Gupi (Prosenjit Chatterjee) is a small-time conman in love with Madhu (Richa Gangopadhyay), a pretty woman whom he met at a wedding he wasn't invited to. Into this picture, the world enters six-year-old Osmita (Baby Titli), who inexplicably believes Gupi to be her dad. And if this wasn't bad enough, Gupi becomes the object of a series of life-threatening attacks by a gang of criminals who seem to know something he doesn't.  While trying desperately to save his life and love, Gupi stumbles upon a deadly secret. A secret that will take him to a small town named Debgarh: A town terrorized by its ruthless MLA and the mafia he controls; a town whose inhabitants' only hope for redemption is Gupi.  Later, he learns that ACP Bikram Singha Roy (Prosenjit Chatterjee), his look alike, is in danger from criminals.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/675361311569602e701ec752",
         "title": "Bikram Singha: The Lion Is Back (2012)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "675361d11569602e701ec76a",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Drama"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xk6mNgpG68fsJMlDSpfRmUez053.jpg",
+        "releaseDate": "29-07-2022",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xk6mNgpG68fsJMlDSpfRmUez053.jpg",
+        "status": "on",
+        "storyline": "A Science teacher in a Christian missionary school is suspended and imprisoned as he refuses to teach the Bible’s Genesis before Darwinian Evolution. As two stalwarts, Reverend Basanta Kumar Chatterjee and Anton De Souza, face each other in court for the trial, a Hindu fundamentalist politician uses the issue for his gain",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/675361d11569602e701ec76a",
+        "title": "A Holy Conspiracy (2022)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3309,6 +3334,30 @@
         }
     },
     {
+        "id": "675351af1bd06316f74934c2",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Action",
+            "Drama"
+        ],
+        "imdbRating": "6.6",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/59iN2DBm5tzKsmI58xUgK3FtgRr.jpg",
+        "releaseDate": "11-11-2015",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/59iN2DBm5tzKsmI58xUgK3FtgRr.jpg",
+        "status": "on",
+        "storyline": "Mavela, 15 years old, is a Black Bronx. She falls madly in love with Marwan, an extremely charismatic member of a rival gang, the 1080s. The young couple is forced to make a brutal choice between gang loyalty and the love they have for one another. An impossible dilemma.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/675351af1bd06316f74934c2",
+        "title": "Black (2015)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "675351b1a9c4f5ebdd1ca1df",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -3334,23 +3383,24 @@
         }
     },
     {
-        "id": "675351af1bd06316f74934c2",
+        "id": "67535163f1df135d5ee378ff",
         "category": "Indian Bangla",
         "director": "Unknown",
         "genre": [
-            "Action",
-            "Drama"
+            "Romance",
+            "Drama",
+            "Family"
         ],
-        "imdbRating": "6.6",
+        "imdbRating": "5.5",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/59iN2DBm5tzKsmI58xUgK3FtgRr.jpg",
-        "releaseDate": "11-11-2015",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/59iN2DBm5tzKsmI58xUgK3FtgRr.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8CrB1yNfwVShajGiL2JDybvQEiU.jpg",
+        "releaseDate": "11-04-2008",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8CrB1yNfwVShajGiL2JDybvQEiU.jpg",
         "status": "on",
-        "storyline": "Mavela, 15 years old, is a Black Bronx. She falls madly in love with Marwan, an extremely charismatic member of a rival gang, the 1080s. The young couple is forced to make a brutal choice between gang loyalty and the love they have for one another. An impossible dilemma.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/675351af1bd06316f74934c2",
-        "title": "Black (2015)",
+        "storyline": "A young guy falls in love with a girl who is engaged to be married.They meet again and the girl also fall in love with him.On the day of her wedding,the girl's father gets a letter and the lovers get married.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67535163f1df135d5ee378ff",
+        "title": "Premer Kahini (2008)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3376,31 +3426,6 @@
         "storyline": "After losing his parents at a very tender age, Bhotbhoti was raised in a ghetto close to the Ganges by his 'daadi' (grandmother) who too has passed away. Daadi was a great story-teller and Bhotbhotis favourite story was the one about mermaids and their world that exists, or rather flourishes underwater. Bhotbhoti's belief was further strenthened when he found out, not in the distant past, a story (movie) on mermaids that floats on the televison screen, called The Mermaid Princess. His most prized possession, the dvd of the film stays in his little trunk under his chowki (bed) until he takes it out every night and puts it into his battered but not run-down collected and repaired dvd player which brings to him his Ariel (the name of the mermaid in the film). The Ganges calls out to him and while his friends (group members) are sloshed, he dives into the waters to look for his mermaid queen, but she is ever-elusive.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/675351acf1df135d5ee3791c",
         "title": "Bhotbhoti (2022)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "67535163f1df135d5ee378ff",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Romance",
-            "Drama",
-            "Family"
-        ],
-        "imdbRating": "5.5",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8CrB1yNfwVShajGiL2JDybvQEiU.jpg",
-        "releaseDate": "11-04-2008",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8CrB1yNfwVShajGiL2JDybvQEiU.jpg",
-        "status": "on",
-        "storyline": "A young guy falls in love with a girl who is engaged to be married.They meet again and the girl also fall in love with him.On the day of her wedding,the girl's father gets a letter and the lovers get married.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67535163f1df135d5ee378ff",
-        "title": "Premer Kahini (2008)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3476,27 +3501,6 @@
         }
     },
     {
-        "id": "67535152a9c4f5ebdd1ca1bb",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gkEhV8LMqajSdCzCjueTZmH2t7h.jpg",
-        "releaseDate": "09-04-2021",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gkEhV8LMqajSdCzCjueTZmH2t7h.jpg",
-        "status": "on",
-        "storyline": "The movie Ei Ami Renu is mainly a story of the '80s, made in the context of the '80s. The story of the movie is reminiscent of the '80s. All the cultures of the '80s have been reflected in the movies. Ei Ami Renu's movie is based on the use of the old days the telephone, music, manners. Ei Ami Renu's story is based on the same novel, written by Samaresh Majumder.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67535152a9c4f5ebdd1ca1bb",
-        "title": "Ei Ami Renu (2021)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "67535154f1df135d5ee378f3",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -3516,6 +3520,27 @@
         "storyline": "Hasu is a young, innocent village boy. He has none to be called as a family in this world. That's why he has made all the villagers his family members. Hasu's life revolves around the love of his life-Kajol and his childhood friend-Anis. When finally Hasu is going to be settled and live happily ever after with Kajol, life takes an unexpected turn and everything falls apart. When Hasu's love and friendship are at stake, what will Hasu do?",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67535154f1df135d5ee378f3",
         "title": "Kathbirali (2020)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "67535152a9c4f5ebdd1ca1bb",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gkEhV8LMqajSdCzCjueTZmH2t7h.jpg",
+        "releaseDate": "09-04-2021",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gkEhV8LMqajSdCzCjueTZmH2t7h.jpg",
+        "status": "on",
+        "storyline": "The movie Ei Ami Renu is mainly a story of the '80s, made in the context of the '80s. The story of the movie is reminiscent of the '80s. All the cultures of the '80s have been reflected in the movies. Ei Ami Renu's movie is based on the use of the old days the telephone, music, manners. Ei Ami Renu's story is based on the same novel, written by Samaresh Majumder.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67535152a9c4f5ebdd1ca1bb",
+        "title": "Ei Ami Renu (2021)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3570,6 +3595,27 @@
         }
     },
     {
+        "id": "67535085a9c4f5ebdd1ca16f",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/t8Ag2VrqXXxLQR18u9YPKWuFwsX.jpg",
+        "releaseDate": "23-05-2009",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/t8Ag2VrqXXxLQR18u9YPKWuFwsX.jpg",
+        "status": "on",
+        "storyline": "A woman can inherit her father's fortune only if she gets married sooner. She ties the knot with an poor man who is in dire need of money.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67535085a9c4f5ebdd1ca16f",
+        "title": "Jamai Raja (2009)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "675350901569602e701ec0eb",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -3617,27 +3663,6 @@
         }
     },
     {
-        "id": "67535085a9c4f5ebdd1ca16f",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/t8Ag2VrqXXxLQR18u9YPKWuFwsX.jpg",
-        "releaseDate": "23-05-2009",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/t8Ag2VrqXXxLQR18u9YPKWuFwsX.jpg",
-        "status": "on",
-        "storyline": "A woman can inherit her father's fortune only if she gets married sooner. She ties the knot with an poor man who is in dire need of money.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67535085a9c4f5ebdd1ca16f",
-        "title": "Jamai Raja (2009)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "67535075f1df135d5ee3789e",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -3654,52 +3679,6 @@
         "storyline": "Haripada AKA Harry, a miserable married man going through a midlife crisis, transforms after falling in love with a younger woman, which ultimately brings discord in his marital life.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67535075f1df135d5ee3789e",
         "title": "Haripada Haribol (2017)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "675350711569602e701ec0d9",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Romance"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/au59AKsYyqgQEKidIeq2oyPSYem.jpg",
-        "releaseDate": "31-08-2018",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/au59AKsYyqgQEKidIeq2oyPSYem.jpg",
-        "status": "on",
-        "storyline": "Pikoo and Priya are madly in love but struggling to make it big in their respective field, when opportunity strikes in the form of a big contract from Singha Roy Group of Industriues which requires the couple to travel to London. However, things take a turn to worse when Aditya, the sole owner of the company, falls in love with Priya and starts wooing her.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/675350711569602e701ec0d9",
-        "title": "Tui Sudhu Amar (2018)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "67535059a6f679272b2b4ede",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Drama"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1dK3ATMFjUCGFXwNj419gS4JArS.jpg",
-        "releaseDate": "22-09-2023",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1dK3ATMFjUCGFXwNj419gS4JArS.jpg",
-        "status": "on",
-        "storyline": "Kaushik Ganguly will bring the story of dismissal in his new film ‘Palan’ in the context of 2022. The characters of Kharij will remain the same, the names will not change. The story will change a bit to keep pace with the context of this era.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67535059a6f679272b2b4ede",
-        "title": "Palan (2023)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3730,6 +3709,52 @@
         }
     },
     {
+        "id": "67535059a6f679272b2b4ede",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Drama"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1dK3ATMFjUCGFXwNj419gS4JArS.jpg",
+        "releaseDate": "22-09-2023",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1dK3ATMFjUCGFXwNj419gS4JArS.jpg",
+        "status": "on",
+        "storyline": "Kaushik Ganguly will bring the story of dismissal in his new film ‘Palan’ in the context of 2022. The characters of Kharij will remain the same, the names will not change. The story will change a bit to keep pace with the context of this era.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67535059a6f679272b2b4ede",
+        "title": "Palan (2023)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "675350711569602e701ec0d9",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Romance"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/au59AKsYyqgQEKidIeq2oyPSYem.jpg",
+        "releaseDate": "31-08-2018",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/au59AKsYyqgQEKidIeq2oyPSYem.jpg",
+        "status": "on",
+        "storyline": "Pikoo and Priya are madly in love but struggling to make it big in their respective field, when opportunity strikes in the form of a big contract from Singha Roy Group of Industriues which requires the couple to travel to London. However, things take a turn to worse when Aditya, the sole owner of the company, falls in love with Priya and starts wooing her.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/675350711569602e701ec0d9",
+        "title": "Tui Sudhu Amar (2018)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "67534f6da9c4f5ebdd1ca11f",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -3746,27 +3771,6 @@
         "storyline": "Khidda (Soumitra Chatterjee) is a swimming coach who teaches swimming to underprivileged kids. He picks Kony (character played by Sriparna Banerjee) from a slum of Calcutta and grooms her to be part of the Bengal Swimming team to compete at the National Swimming Championship. However, politics, poverty and social stigma emerge as distinct roadblocks in their path.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67534f6da9c4f5ebdd1ca11f",
         "title": "Kony (1984)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "67534f65f1df135d5ee3785e",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gpWFeaycmxWdPsL2BDcPQ7i44H2.jpg",
-        "releaseDate": "31-01-2003",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gpWFeaycmxWdPsL2BDcPQ7i44H2.jpg",
-        "status": "on",
-        "storyline": "An honest man is falsely accused and jailed. When he learns that he has a twin brother who is a meek police inspector, he pretends to be the policeman in order to nab culprits and find his lost uncle.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67534f65f1df135d5ee3785e",
-        "title": "Rakhe Hari Mare Ke (2003)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3795,20 +3799,20 @@
         }
     },
     {
-        "id": "67534f59a9c4f5ebdd1ca119",
+        "id": "67534f65f1df135d5ee3785e",
         "category": "Indian Bangla",
         "director": "Unknown",
         "genre": [],
         "imdbRating": "0",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/l2J5ZSsyANFRXE4mgGTBN2FRGdi.jpg",
-        "releaseDate": "07-07-2005",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/l2J5ZSsyANFRXE4mgGTBN2FRGdi.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gpWFeaycmxWdPsL2BDcPQ7i44H2.jpg",
+        "releaseDate": "31-01-2003",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gpWFeaycmxWdPsL2BDcPQ7i44H2.jpg",
         "status": "on",
-        "storyline": "Raju Uncle, a poor young teacher, takes care of orphans at his mortgaged house. He finds a well-paying secret detective job which does not merit him to help pay off his loan amount.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67534f59a9c4f5ebdd1ca119",
-        "title": "Raju Uncle (2005)",
+        "storyline": "An honest man is falsely accused and jailed. When he learns that he has a twin brother who is a meek police inspector, he pretends to be the policeman in order to nab culprits and find his lost uncle.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67534f65f1df135d5ee3785e",
+        "title": "Rakhe Hari Mare Ke (2003)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3816,22 +3820,20 @@
         }
     },
     {
-        "id": "67534f511bd06316f7493417",
+        "id": "67534f55a6f679272b2b4e91",
         "category": "Indian Bangla",
         "director": "Unknown",
-        "genre": [
-            "Thriller"
-        ],
-        "imdbRating": "7.4",
+        "genre": [],
+        "imdbRating": "0",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/l01wF0ImU8I2Mr1lb5zODooqnht.jpg",
-        "releaseDate": "28-09-2011",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/l01wF0ImU8I2Mr1lb5zODooqnht.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/c45dh0nvJ5isYDRiayadVFGIGrk.jpg",
+        "releaseDate": "19-04-2008",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/c45dh0nvJ5isYDRiayadVFGIGrk.jpg",
         "status": "on",
-        "storyline": "A serial killer terrorises the city of Kolkata and leaves behind verses of Bengali poetry. The police seek the help of a retired officer to unravel the case and find the perpetrator.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67534f511bd06316f7493417",
-        "title": "Baishe Srabon (2011)",
+        "storyline": "An honest traffic constable is forced to become a dreaded goon in order to bring justice when some corrupt officers try to save a morally flexible politician's criminal son.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67534f55a6f679272b2b4e91",
+        "title": "Satyameba Jayate (2008)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3886,20 +3888,43 @@
         }
     },
     {
-        "id": "67534f55a6f679272b2b4e91",
+        "id": "67534f59a9c4f5ebdd1ca119",
         "category": "Indian Bangla",
         "director": "Unknown",
         "genre": [],
         "imdbRating": "0",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/c45dh0nvJ5isYDRiayadVFGIGrk.jpg",
-        "releaseDate": "19-04-2008",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/c45dh0nvJ5isYDRiayadVFGIGrk.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/l2J5ZSsyANFRXE4mgGTBN2FRGdi.jpg",
+        "releaseDate": "07-07-2005",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/l2J5ZSsyANFRXE4mgGTBN2FRGdi.jpg",
         "status": "on",
-        "storyline": "An honest traffic constable is forced to become a dreaded goon in order to bring justice when some corrupt officers try to save a morally flexible politician's criminal son.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67534f55a6f679272b2b4e91",
-        "title": "Satyameba Jayate (2008)",
+        "storyline": "Raju Uncle, a poor young teacher, takes care of orphans at his mortgaged house. He finds a well-paying secret detective job which does not merit him to help pay off his loan amount.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67534f59a9c4f5ebdd1ca119",
+        "title": "Raju Uncle (2005)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "67534f511bd06316f7493417",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Thriller"
+        ],
+        "imdbRating": "7.4",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/l01wF0ImU8I2Mr1lb5zODooqnht.jpg",
+        "releaseDate": "28-09-2011",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/l01wF0ImU8I2Mr1lb5zODooqnht.jpg",
+        "status": "on",
+        "storyline": "A serial killer terrorises the city of Kolkata and leaves behind verses of Bengali poetry. The police seek the help of a retired officer to unravel the case and find the perpetrator.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67534f511bd06316f7493417",
+        "title": "Baishe Srabon (2011)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3921,6 +3946,30 @@
         "storyline": "A married couple who start on the wrong side and detest each other eventually grow close and learn to appreciate and love each other.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67534f4aa8919c414d64ae65",
         "title": "Tobu Aporichito (2016)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "67534f46f1df135d5ee37852",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Mystery",
+            "Thriller"
+        ],
+        "imdbRating": "4",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8cTBeGDT6bYYfHva5FSnMkY3lWa.jpg",
+        "releaseDate": "07-02-2020",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8cTBeGDT6bYYfHva5FSnMkY3lWa.jpg",
+        "status": "on",
+        "storyline": "An author’s life changes completely after two sisters come to work for him. Is this a sinister war of love and identity?",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67534f46f1df135d5ee37852",
+        "title": "Sin Sister (2020)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3969,30 +4018,6 @@
         "storyline": "10 years after The Bong Connection, The Bongs Again is a journey of two young women. Sara, in her 20s, comes to Kolkata from the UK to look for her biological mother. Oli, also in her 20s, goes to London from Kolkata in search of her father who had left her and the family. The story takes us through their journeys, the connections they make, and the pursuit of finding their blood relations. The Bongs Again is fun-filled but with insights which change the way we perceive life. The film depicts today's cosmo Calcuttans and NRI Bengalis, their lifestyle, thinking, and approach towards life.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67534f48a6f679272b2b4e8b",
         "title": "The Bongs Again (2017)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "67534f46f1df135d5ee37852",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Mystery",
-            "Thriller"
-        ],
-        "imdbRating": "4",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8cTBeGDT6bYYfHva5FSnMkY3lWa.jpg",
-        "releaseDate": "07-02-2020",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8cTBeGDT6bYYfHva5FSnMkY3lWa.jpg",
-        "status": "on",
-        "storyline": "An author’s life changes completely after two sisters come to work for him. Is this a sinister war of love and identity?",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67534f46f1df135d5ee37852",
-        "title": "Sin Sister (2020)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -4162,27 +4187,6 @@
         }
     },
     {
-        "id": "662d37f7451ef5ca57805a18",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [],
-        "imdbRating": "7",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/suxNh06DFUlPHNdAggOvuwzYV6D.jpg",
-        "releaseDate": "14-04-2016",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/suxNh06DFUlPHNdAggOvuwzYV6D.jpg",
-        "status": "on",
-        "storyline": "Free as a bird. To wander. To nestle. To take flight. We are not.  As India gained its much awaited independence in 1947, a race faced another struggle. Bengal was divided and hundreds of thousands of Bengalis were displaced and divided on the basis of their religion. The Hindus were forced out as East Bengal was made a part of Pakistan and the same fate lay in store for the Muslims of West Bengal. Millions became refugees in their own homeland, and thousands still bear the cross and the scar.  The film is a human saga of a truncated land and how people are trying to relive their destiny.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/662d37f7451ef5ca57805a18",
-        "title": "Shankhachil (2016)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "662d37f4cbc25ee17167cd71",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -4197,6 +4201,27 @@
         "storyline": "Cornered by a snooty in-law amid an awkward family lunch, Shibashis Saha, a middle-class man, makes a spur-of-the-moment decision to take his wife and two daughters to Switzerland for a vacation but ends up at Kalighat police station.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/662d37f4cbc25ee17167cd71",
         "title": "Switzerland (2020)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "662d37f7451ef5ca57805a18",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [],
+        "imdbRating": "7",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/suxNh06DFUlPHNdAggOvuwzYV6D.jpg",
+        "releaseDate": "14-04-2016",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/suxNh06DFUlPHNdAggOvuwzYV6D.jpg",
+        "status": "on",
+        "storyline": "Free as a bird. To wander. To nestle. To take flight. We are not.  As India gained its much awaited independence in 1947, a race faced another struggle. Bengal was divided and hundreds of thousands of Bengalis were displaced and divided on the basis of their religion. The Hindus were forced out as East Bengal was made a part of Pakistan and the same fate lay in store for the Muslims of West Bengal. Millions became refugees in their own homeland, and thousands still bear the cross and the scar.  The film is a human saga of a truncated land and how people are trying to relive their destiny.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/662d37f7451ef5ca57805a18",
+        "title": "Shankhachil (2016)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -4842,27 +4867,6 @@
         }
     },
     {
-        "id": "65b8f481ca07240637061b3c",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [],
-        "imdbRating": "5",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://images.news18.com/static-bengali/uploads/2024/01/36-Ghanta-2024-01-d5e2a124f44ce183be35f960cd0ec4f0.jpg",
-        "releaseDate": "30-01-2024",
-        "sliderUrl": "https://images.news18.com/static-bengali/uploads/2024/01/36-Ghanta-2024-01-d5e2a124f44ce183be35f960cd0ec4f0.jpg",
-        "status": "on",
-        "storyline": "আর্থিক সমস্যায় জর্জরিত হয়ে প্রচুর টাকা লোন নিয়ে ফেলেন ব্যবসায়ী নীহার। কিন্তু শেয়ার মার্কেটে ধস নামার কারণে তাঁর সব টাকা ডুবে যায়। পাওনাদারদের চাপে টাকা জোগাড় করতে বেরোন তিনি। কিন্তু রাস্তায় দুর্ঘটনাগ্রস্ত গাড়ির মুখোমুখি হয়ে সেই গাড়ির ডিকিতে কিছু টাকা দেখতে পান। লোভ সামলাতে না পেরে সমস্ত টাকা আত্মসাৎ করে ফেরার পথ ধরেন। ভাগ্যের পরিহাসে রাস্তা ভুলে জঙ্গলে আশ্রয় নেন তিনি। আর সেই টাকার জন্যই পাকেচক্রে তিনি জড়িয়ে পড়েন রাজনৈতিক জালে। এই ঘটনা নীহারকে কোন দিকে নিয়ে যাবে, সেই উত্তর পেতে গেলে তো চোখ রাখতে হবে ওটিটি প্ল্যাটফর্ম ক্লিক-এর পর্দায়। কারণ জানুয়ারি মাসেই আসছে লোভ, প্রতারণা, বিফলতায় জর্জরিত এক রোমহর্ষক থ্রিলার ‘৩৬ ঘণ্টা’।",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/65b8f481ca07240637061b3c",
-        "title": "36 Ghanta (2024)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "65b8f5afca07240637061b7e",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -4881,6 +4885,27 @@
         "storyline": "Majnu is the story of an upright young woman who must choose between marrying the NRI groom of her parents' choosing, and her true love.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/65b8f5afca07240637061b7e",
         "title": "Majnu (2013)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "65b8f481ca07240637061b3c",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [],
+        "imdbRating": "5",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://images.news18.com/static-bengali/uploads/2024/01/36-Ghanta-2024-01-d5e2a124f44ce183be35f960cd0ec4f0.jpg",
+        "releaseDate": "30-01-2024",
+        "sliderUrl": "https://images.news18.com/static-bengali/uploads/2024/01/36-Ghanta-2024-01-d5e2a124f44ce183be35f960cd0ec4f0.jpg",
+        "status": "on",
+        "storyline": "আর্থিক সমস্যায় জর্জরিত হয়ে প্রচুর টাকা লোন নিয়ে ফেলেন ব্যবসায়ী নীহার। কিন্তু শেয়ার মার্কেটে ধস নামার কারণে তাঁর সব টাকা ডুবে যায়। পাওনাদারদের চাপে টাকা জোগাড় করতে বেরোন তিনি। কিন্তু রাস্তায় দুর্ঘটনাগ্রস্ত গাড়ির মুখোমুখি হয়ে সেই গাড়ির ডিকিতে কিছু টাকা দেখতে পান। লোভ সামলাতে না পেরে সমস্ত টাকা আত্মসাৎ করে ফেরার পথ ধরেন। ভাগ্যের পরিহাসে রাস্তা ভুলে জঙ্গলে আশ্রয় নেন তিনি। আর সেই টাকার জন্যই পাকেচক্রে তিনি জড়িয়ে পড়েন রাজনৈতিক জালে। এই ঘটনা নীহারকে কোন দিকে নিয়ে যাবে, সেই উত্তর পেতে গেলে তো চোখ রাখতে হবে ওটিটি প্ল্যাটফর্ম ক্লিক-এর পর্দায়। কারণ জানুয়ারি মাসেই আসছে লোভ, প্রতারণা, বিফলতায় জর্জরিত এক রোমহর্ষক থ্রিলার ‘৩৬ ঘণ্টা’।",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/65b8f481ca07240637061b3c",
+        "title": "36 Ghanta (2024)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -4936,31 +4961,6 @@
         }
     },
     {
-        "id": "65aeb16f4f2e676a2427e6da",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Crime",
-            "Comedy",
-            "Thriller"
-        ],
-        "imdbRating": "10",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eEFvPQ6JRQmcrIdSQkqnTFLVWyZ.jpg",
-        "releaseDate": "19-01-2024",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eEFvPQ6JRQmcrIdSQkqnTFLVWyZ.jpg",
-        "status": "on",
-        "storyline": "The notorious Bimal Mandal, who ruled the Rishra-Hindmotor-Konnagar area for years, gets arrested by Dibakar Sen. However, he gets away due to lack of evidence. Soon, Dibakar and Hubba, seem to become alter egos of one another and morality gets blurred.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/65aeb16f4f2e676a2427e6da",
-        "title": "Hubba (2024)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "6537f34a99fb1e9918b719c6",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -4979,6 +4979,31 @@
         "storyline": "Jongole Mitin Mashi is based on a story of anti-poaching of elephants and depicts the fight of Mitin against the enemies of the forest. Sequel to the 2019 detective thriller Mitin Mashi.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6537f34a99fb1e9918b719c6",
         "title": "Jongole Mitin Mashi (2023)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "65aeb16f4f2e676a2427e6da",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Crime",
+            "Comedy",
+            "Thriller"
+        ],
+        "imdbRating": "10",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eEFvPQ6JRQmcrIdSQkqnTFLVWyZ.jpg",
+        "releaseDate": "19-01-2024",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eEFvPQ6JRQmcrIdSQkqnTFLVWyZ.jpg",
+        "status": "on",
+        "storyline": "The notorious Bimal Mandal, who ruled the Rishra-Hindmotor-Konnagar area for years, gets arrested by Dibakar Sen. However, he gets away due to lack of evidence. Soon, Dibakar and Hubba, seem to become alter egos of one another and morality gets blurred.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/65aeb16f4f2e676a2427e6da",
+        "title": "Hubba (2024)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -5543,27 +5568,6 @@
         }
     },
     {
-        "id": "6508528496b9c188ee5c4891",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [],
-        "imdbRating": "8.5",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://upload.wikimedia.org/wikipedia/en/d/d3/Tolly_Lights.jpg",
-        "releaseDate": "29-02-2008",
-        "sliderUrl": "https://upload.wikimedia.org/wikipedia/en/d/d3/Tolly_Lights.jpg",
-        "status": "on",
-        "storyline": "Tolly Lights is a 2008 Bengali-language Indian feature film directed by Arjun Chakraborty, starring Sreelekha Mitra, Abhishek Chatterjee, Priyadarshini Chatterjee and Arjun Chakraborty in lead roles. The Film is based on the novel \"Rangeen Prithibi\" by Suchitra Bhattacharya.[1][2] Hindi film actor Sunny Deol played an important role in the film.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6508528496b9c188ee5c4891",
-        "title": "Tolly Lights (2008)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "650850823e400dd6bba7b24a",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -5580,6 +5584,27 @@
         "storyline": "The story develops around the evolution of Titli from girl to womanhood.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/650850823e400dd6bba7b24a",
         "title": "Titli (2002)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "6508528496b9c188ee5c4891",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [],
+        "imdbRating": "8.5",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://upload.wikimedia.org/wikipedia/en/d/d3/Tolly_Lights.jpg",
+        "releaseDate": "29-02-2008",
+        "sliderUrl": "https://upload.wikimedia.org/wikipedia/en/d/d3/Tolly_Lights.jpg",
+        "status": "on",
+        "storyline": "Tolly Lights is a 2008 Bengali-language Indian feature film directed by Arjun Chakraborty, starring Sreelekha Mitra, Abhishek Chatterjee, Priyadarshini Chatterjee and Arjun Chakraborty in lead roles. The Film is based on the novel \"Rangeen Prithibi\" by Suchitra Bhattacharya.[1][2] Hindi film actor Sunny Deol played an important role in the film.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6508528496b9c188ee5c4891",
+        "title": "Tolly Lights (2008)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -5701,29 +5726,6 @@
         }
     },
     {
-        "id": "64691ceb7e1f14bdcbf88732",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Comedy"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/udomFpeNteVJomRFJCSEA23zM7N.jpg",
-        "releaseDate": "19-05-2023",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/udomFpeNteVJomRFJCSEA23zM7N.jpg",
-        "status": "on",
-        "storyline": "Upcoming Comedy Drama Film by Sayantan Ghoshal",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64691ceb7e1f14bdcbf88732",
-        "title": "Tenida And Company (2023)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "64b5376b4f6e3ad0116cd854",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -5742,6 +5744,29 @@
         "storyline": "Both Abir Chatterjee and Parambrata Chattopadhyay fall for Lahoma Bhattacharya. Who is going to get the bimbette?",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64b5376b4f6e3ad0116cd854",
         "title": "Biye Bibhrat (2023)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "64691ceb7e1f14bdcbf88732",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Comedy"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/udomFpeNteVJomRFJCSEA23zM7N.jpg",
+        "releaseDate": "19-05-2023",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/udomFpeNteVJomRFJCSEA23zM7N.jpg",
+        "status": "on",
+        "storyline": "Upcoming Comedy Drama Film by Sayantan Ghoshal",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64691ceb7e1f14bdcbf88732",
+        "title": "Tenida And Company (2023)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -5772,29 +5797,6 @@
         }
     },
     {
-        "id": "64e841f80316a8408ee0b9f8",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Horror"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/n4EL6q1gmFX7sKw8nCJZ65P5wHp.jpg",
-        "releaseDate": "10-06-2022",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/n4EL6q1gmFX7sKw8nCJZ65P5wHp.jpg",
-        "status": "on",
-        "storyline": "A possessd little girl tries to destroy her family.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64e841f80316a8408ee0b9f8",
-        "title": "Rish (2022)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "64e842648f1f34d1aec9cd1e",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -5812,6 +5814,29 @@
         "storyline": "A coming-of-age love story about two Kolkata-bred individuals, Ritoban and Anindita. After a devastating incident, they reminisce about their dream life but face limited choices.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64e842648f1f34d1aec9cd1e",
         "title": "Shohorer Ushnotomo Din E (2023)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "64e841f80316a8408ee0b9f8",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Horror"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/n4EL6q1gmFX7sKw8nCJZ65P5wHp.jpg",
+        "releaseDate": "10-06-2022",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/n4EL6q1gmFX7sKw8nCJZ65P5wHp.jpg",
+        "status": "on",
+        "storyline": "A possessd little girl tries to destroy her family.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64e841f80316a8408ee0b9f8",
+        "title": "Rish (2022)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -5932,27 +5957,6 @@
         }
     },
     {
-        "id": "64d89dafad5ce85d7f08f56b",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/w54vvN65n4T8aT5Hte6tbl2KjSd.jpg",
-        "releaseDate": "05-08-2022",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/w54vvN65n4T8aT5Hte6tbl2KjSd.jpg",
-        "status": "on",
-        "storyline": "The film connects apparently disconnected stories of two men who have lost their way of life as a consequence of unexpected lockout or closure of factory.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64d89dafad5ce85d7f08f56b",
-        "title": "Akash Ongshoto Meghla (2022)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "64d67657331e9ee50b3c33b8",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -5970,6 +5974,27 @@
         "storyline": "A young woman is left to her own devices when her sickly husband dies. Based on the novel by Rabindranath Tagore.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64d67657331e9ee50b3c33b8",
         "title": "Chokher Bali (2003)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "64d89dafad5ce85d7f08f56b",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/w54vvN65n4T8aT5Hte6tbl2KjSd.jpg",
+        "releaseDate": "05-08-2022",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/w54vvN65n4T8aT5Hte6tbl2KjSd.jpg",
+        "status": "on",
+        "storyline": "The film connects apparently disconnected stories of two men who have lost their way of life as a consequence of unexpected lockout or closure of factory.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64d89dafad5ce85d7f08f56b",
+        "title": "Akash Ongshoto Meghla (2022)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -6002,27 +6027,6 @@
         }
     },
     {
-        "id": "64d4e6f16587e8edaa326a3f",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [],
-        "imdbRating": "7.5",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://cdn.spicyonion.com/cache/images/profile/title/lal-shaheber-kuthi-bengali-movie/yOBqYK5JbMeaNVve50a0M4N1ABY-225x300.jpg",
-        "releaseDate": "11-07-2012",
-        "sliderUrl": "https://cdn.spicyonion.com/cache/images/profile/title/lal-shaheber-kuthi-bengali-movie/yOBqYK5JbMeaNVve50a0M4N1ABY-225x300.jpg",
-        "status": "on",
-        "storyline": "",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64d4e6f16587e8edaa326a3f",
-        "title": "Lal Saheber Kuthi (2012)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "64d4e455ad5ce85d7f085ad2",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -6040,6 +6044,27 @@
         "storyline": "Sandip Ray's next where 4 ghost stories are spun together in a comical twist surrounding unusual events.The film is a collection of four short films based on four Bengali short stories- Sharadindu Bandyopadhyay's - Bhut Bhabishyat, Satyajit Ray's- Brown Saheber Bari, Anath Babur Bhoy and Lucknow-er Duel.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64d4e455ad5ce85d7f085ad2",
         "title": "Jekhane Bhooter Bhoy (2012)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "64d4e6f16587e8edaa326a3f",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [],
+        "imdbRating": "7.5",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://cdn.spicyonion.com/cache/images/profile/title/lal-shaheber-kuthi-bengali-movie/yOBqYK5JbMeaNVve50a0M4N1ABY-225x300.jpg",
+        "releaseDate": "11-07-2012",
+        "sliderUrl": "https://cdn.spicyonion.com/cache/images/profile/title/lal-shaheber-kuthi-bengali-movie/yOBqYK5JbMeaNVve50a0M4N1ABY-225x300.jpg",
+        "status": "on",
+        "storyline": "",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64d4e6f16587e8edaa326a3f",
+        "title": "Lal Saheber Kuthi (2012)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -6167,6 +6192,30 @@
         }
     },
     {
+        "id": "64d23f2e36e1174896190872",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Family",
+            "Drama"
+        ],
+        "imdbRating": "8",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5w9OaPPAnheu2PdkdqdMPjB1GZg.jpg",
+        "releaseDate": "23-01-2015",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5w9OaPPAnheu2PdkdqdMPjB1GZg.jpg",
+        "status": "on",
+        "storyline": "Focusing on the predicaments of those born with genetic defect causing dwarfism, the film is the love story between Khoka and Soma.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64d23f2e36e1174896190872",
+        "title": "Chotoder Chobi (2015)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "64d240c036e117489619093e",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -6188,23 +6237,20 @@
         }
     },
     {
-        "id": "64d23f2e36e1174896190872",
+        "id": "64d23db4091605158707b14c",
         "category": "Indian Bangla",
         "director": "Unknown",
-        "genre": [
-            "Family",
-            "Drama"
-        ],
-        "imdbRating": "8",
+        "genre": [],
+        "imdbRating": "8.5",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5w9OaPPAnheu2PdkdqdMPjB1GZg.jpg",
-        "releaseDate": "23-01-2015",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5w9OaPPAnheu2PdkdqdMPjB1GZg.jpg",
+        "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/flop-e--bengali--et00009064-24-03-2017-17-57-04.jpg",
+        "releaseDate": "07-02-2012",
+        "sliderUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/flop-e--bengali--et00009064-24-03-2017-17-57-04.jpg",
         "status": "on",
-        "storyline": "Focusing on the predicaments of those born with genetic defect causing dwarfism, the film is the love story between Khoka and Soma.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64d23f2e36e1174896190872",
-        "title": "Chotoder Chobi (2015)",
+        "storyline": "",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64d23db4091605158707b14c",
+        "title": "Flop-E (2012)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -6230,27 +6276,6 @@
         "storyline": "Samrat's relationship with Anjali is threatened when her cruel brother disapproves of him. In order to win him over, Samrat pretends to be a successful businessman.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64d23e7436e1174896190838",
         "title": "Idiot (2012)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "64d23db4091605158707b14c",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [],
-        "imdbRating": "8.5",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/flop-e--bengali--et00009064-24-03-2017-17-57-04.jpg",
-        "releaseDate": "07-02-2012",
-        "sliderUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/flop-e--bengali--et00009064-24-03-2017-17-57-04.jpg",
-        "status": "on",
-        "storyline": "",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64d23db4091605158707b14c",
-        "title": "Flop-E (2012)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -6348,6 +6373,30 @@
         }
     },
     {
+        "id": "64c8bebdc20522cc09c0d876",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Comedy",
+            "Romance"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8iMWXkxP4L4YaHbFyKXlgtNSdRo.jpg",
+        "releaseDate": "17-02-2023",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8iMWXkxP4L4YaHbFyKXlgtNSdRo.jpg",
+        "status": "on",
+        "storyline": "BK Entertainment's first venture 'Daal Bati Churma (Chocchori)' stars actor-producers Bonny Sengupta as a Rajasthani living in North Kolkata and Koushani Mukherjee as a South Kolkata-based Bengali.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64c8bebdc20522cc09c0d876",
+        "title": "Daal Baati Churma (Chacchari) (2023)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "64c8b89372782b72608a34af",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -6371,23 +6420,20 @@
         }
     },
     {
-        "id": "64c8bebdc20522cc09c0d876",
+        "id": "64c692ee472a2f067db4b935",
         "category": "Indian Bangla",
         "director": "Unknown",
-        "genre": [
-            "Comedy",
-            "Romance"
-        ],
-        "imdbRating": "0",
+        "genre": [],
+        "imdbRating": "7.7",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8iMWXkxP4L4YaHbFyKXlgtNSdRo.jpg",
-        "releaseDate": "17-02-2023",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8iMWXkxP4L4YaHbFyKXlgtNSdRo.jpg",
+        "posterUrl": "https://m.media-amazon.com/images/M/MV5BNWVlOTE5ODctOTljMC00NTI4LWEyYWItY2Y5OTQxNTRlYWRmXkEyXkFqcGdeQXVyMTAxMjc1NDI@._V1_FMjpg_UX1000_.jpg",
+        "releaseDate": "05-05-2022",
+        "sliderUrl": "https://m.media-amazon.com/images/M/MV5BNWVlOTE5ODctOTljMC00NTI4LWEyYWItY2Y5OTQxNTRlYWRmXkEyXkFqcGdeQXVyMTAxMjc1NDI@._V1_FMjpg_UX1000_.jpg",
         "status": "on",
-        "storyline": "BK Entertainment's first venture 'Daal Bati Churma (Chocchori)' stars actor-producers Bonny Sengupta as a Rajasthani living in North Kolkata and Koushani Mukherjee as a South Kolkata-based Bengali.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64c8bebdc20522cc09c0d876",
-        "title": "Daal Baati Churma (Chacchari) (2023)",
+        "storyline": "",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64c692ee472a2f067db4b935",
+        "title": "Meter Down (2022)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -6418,27 +6464,6 @@
         }
     },
     {
-        "id": "64c692ee472a2f067db4b935",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [],
-        "imdbRating": "7.7",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://m.media-amazon.com/images/M/MV5BNWVlOTE5ODctOTljMC00NTI4LWEyYWItY2Y5OTQxNTRlYWRmXkEyXkFqcGdeQXVyMTAxMjc1NDI@._V1_FMjpg_UX1000_.jpg",
-        "releaseDate": "05-05-2022",
-        "sliderUrl": "https://m.media-amazon.com/images/M/MV5BNWVlOTE5ODctOTljMC00NTI4LWEyYWItY2Y5OTQxNTRlYWRmXkEyXkFqcGdeQXVyMTAxMjc1NDI@._V1_FMjpg_UX1000_.jpg",
-        "status": "on",
-        "storyline": "",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64c692ee472a2f067db4b935",
-        "title": "Meter Down (2022)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "64c4cada472a2f067db47097",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -6456,30 +6481,6 @@
         "storyline": "Kigan, an artist, decides to create the world's largest Durga idol at Deshbandhu Park in South Kolkata. However, the enmity between friends and bruised egos threaten to destroy his mammoth endeavour.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64c4cada472a2f067db47097",
         "title": "Asur (2020)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "64c12770ddb6d6eb8312363f",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Family",
-            "Drama"
-        ],
-        "imdbRating": "6.9",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9Vk11czZi8TUim4bOyxZIPgPByK.jpg",
-        "releaseDate": "01-05-2015",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9Vk11czZi8TUim4bOyxZIPgPByK.jpg",
-        "status": "on",
-        "storyline": "A story of relationships that explores the intricacies of the married life, of life-long companionship, of promises and expectations and love.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64c12770ddb6d6eb8312363f",
-        "title": "Belaseshe (2015)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -6527,6 +6528,30 @@
         "storyline": "Arshinagar is a Bengali musical romance drama film directed by Aparna Sen. The screenplay is an adaptation of Shakespeare's Romeo and Juliet.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64c12540ddb6d6eb83123548",
         "title": "Arshinagar (2015)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "64c12770ddb6d6eb8312363f",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Family",
+            "Drama"
+        ],
+        "imdbRating": "6.9",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9Vk11czZi8TUim4bOyxZIPgPByK.jpg",
+        "releaseDate": "01-05-2015",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9Vk11czZi8TUim4bOyxZIPgPByK.jpg",
+        "status": "on",
+        "storyline": "A story of relationships that explores the intricacies of the married life, of life-long companionship, of promises and expectations and love.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64c12770ddb6d6eb8312363f",
+        "title": "Belaseshe (2015)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -6604,27 +6629,6 @@
         }
     },
     {
-        "id": "64b7d40046e150397a513c70",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://m.media-amazon.com/images/M/MV5BZWFiYTY1YjktZThkYS00YWE3LWExYzYtMTVhNTk0ZGQ1ZTJhXkEyXkFqcGdeQXVyNjA3OTI5MjA@._V1_FMjpg_UX1000_.jpg",
-        "releaseDate": "12-08-2011",
-        "sliderUrl": "https://m.media-amazon.com/images/M/MV5BZWFiYTY1YjktZThkYS00YWE3LWExYzYtMTVhNTk0ZGQ1ZTJhXkEyXkFqcGdeQXVyNjA3OTI5MjA@._V1_FMjpg_UX1000_.jpg",
-        "status": "on",
-        "storyline": "Sorting through a backlog of email proves nostalgic and illuminating for a young alcoholic.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64b7d40046e150397a513c70",
-        "title": "Uro Chithi (2011)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "64b7d637bf6b7a4a58a884ae",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -6675,6 +6679,27 @@
         }
     },
     {
+        "id": "64b7d40046e150397a513c70",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://m.media-amazon.com/images/M/MV5BZWFiYTY1YjktZThkYS00YWE3LWExYzYtMTVhNTk0ZGQ1ZTJhXkEyXkFqcGdeQXVyNjA3OTI5MjA@._V1_FMjpg_UX1000_.jpg",
+        "releaseDate": "12-08-2011",
+        "sliderUrl": "https://m.media-amazon.com/images/M/MV5BZWFiYTY1YjktZThkYS00YWE3LWExYzYtMTVhNTk0ZGQ1ZTJhXkEyXkFqcGdeQXVyNjA3OTI5MjA@._V1_FMjpg_UX1000_.jpg",
+        "status": "on",
+        "storyline": "Sorting through a backlog of email proves nostalgic and illuminating for a young alcoholic.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64b7d40046e150397a513c70",
+        "title": "Uro Chithi (2011)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "64b68fb214ca548e34b4018c",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -6691,6 +6716,29 @@
         "storyline": "A Bengali language rock musical.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64b68fb214ca548e34b4018c",
         "title": "Ranjana Ami Ar Asbo Na (2011)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "64b68d8a60549162bcb09f4d",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Comedy"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eiJxKfLyaYRrB44iAxwcXBiRT75.jpg",
+        "releaseDate": "09-09-2011",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eiJxKfLyaYRrB44iAxwcXBiRT75.jpg",
+        "status": "on",
+        "storyline": "One girl loves four boys in different ways,feeling hard to find the better ones.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64b68d8a60549162bcb09f4d",
+        "title": "Rang Milanti (2011)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -6722,22 +6770,22 @@
         }
     },
     {
-        "id": "64b68d8a60549162bcb09f4d",
+        "id": "64b6899f6a7ee4a51f166d11",
         "category": "Indian Bangla",
         "director": "Unknown",
         "genre": [
-            "Comedy"
+            "Drama"
         ],
-        "imdbRating": "0",
+        "imdbRating": "7",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eiJxKfLyaYRrB44iAxwcXBiRT75.jpg",
-        "releaseDate": "09-09-2011",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eiJxKfLyaYRrB44iAxwcXBiRT75.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pHCghTIRYBvy7hfAQ6VnAO9w9EP.jpg",
+        "releaseDate": "01-04-2011",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pHCghTIRYBvy7hfAQ6VnAO9w9EP.jpg",
         "status": "on",
-        "storyline": "One girl loves four boys in different ways,feeling hard to find the better ones.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64b68d8a60549162bcb09f4d",
-        "title": "Rang Milanti (2011)",
+        "storyline": "The film is the effective exploration of a situation wherein a bereaved mother comes to terms with her late son’s sexual identity.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64b6899f6a7ee4a51f166d11",
+        "title": "Memories in March (2011)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -6770,22 +6818,23 @@
         }
     },
     {
-        "id": "64b6899f6a7ee4a51f166d11",
+        "id": "64b5476db7b302e0569c959c",
         "category": "Indian Bangla",
         "director": "Unknown",
         "genre": [
-            "Drama"
+            "Comedy",
+            "Romance"
         ],
-        "imdbRating": "7",
+        "imdbRating": "6",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pHCghTIRYBvy7hfAQ6VnAO9w9EP.jpg",
-        "releaseDate": "01-04-2011",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pHCghTIRYBvy7hfAQ6VnAO9w9EP.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1kMp37wWNIc53jVteAszJhrIVe8.jpg",
+        "releaseDate": "30-09-2011",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1kMp37wWNIc53jVteAszJhrIVe8.jpg",
         "status": "on",
-        "storyline": "The film is the effective exploration of a situation wherein a bereaved mother comes to terms with her late son’s sexual identity.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64b6899f6a7ee4a51f166d11",
-        "title": "Memories in March (2011)",
+        "storyline": "The film is filled with hilarious moments and sequences that will entertain the mass audience greatly. The credit for this goes squarely to Soham who puts in a sparklingly fresh and funny performance and dances well too in his image of a very ordinary and simple boy who is scared out of his wits with the threat of death hanging over him like Damocles’ sword. It feels good to finally meet a hero who is timid of his opponents, does not sport a six-abs body and is like most young men of his age.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64b5476db7b302e0569c959c",
+        "title": "Faande Poriya Boga Kande Re (2011)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -6807,30 +6856,6 @@
         "storyline": "Manas is an insurance agent. He lives with his wife Mamata and son Shamik. Mamata is dissatisfied by her husband's outlook and dreams of bringing up her son differently. But, when Shamik grows up he starts rebelling against his mother's decisions and dominance.  ~Wikipedia",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64b544f0bfdfac887d7aedca",
         "title": "Icche (2011)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "64b5476db7b302e0569c959c",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Comedy",
-            "Romance"
-        ],
-        "imdbRating": "6",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1kMp37wWNIc53jVteAszJhrIVe8.jpg",
-        "releaseDate": "30-09-2011",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1kMp37wWNIc53jVteAszJhrIVe8.jpg",
-        "status": "on",
-        "storyline": "The film is filled with hilarious moments and sequences that will entertain the mass audience greatly. The credit for this goes squarely to Soham who puts in a sparklingly fresh and funny performance and dances well too in his image of a very ordinary and simple boy who is scared out of his wits with the threat of death hanging over him like Damocles’ sword. It feels good to finally meet a hero who is timid of his opponents, does not sport a six-abs body and is like most young men of his age.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64b5476db7b302e0569c959c",
-        "title": "Faande Poriya Boga Kande Re (2011)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -7082,6 +7107,29 @@
         }
     },
     {
+        "id": "64a6c4ee5e64766791ec2726",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Action"
+        ],
+        "imdbRating": "5",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hzEvwGC7cYt50S3bBUKDmR1EcvM.jpg",
+        "releaseDate": "30-07-2010",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hzEvwGC7cYt50S3bBUKDmR1EcvM.jpg",
+        "status": "on",
+        "storyline": "Indra attempts to rescue Anuradha, his best friend's sister, when she gets involved in an ongoing family feud, both of her brothers are killed and things take a turn for the worse.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64a6c4ee5e64766791ec2726",
+        "title": "Josh (2010)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "64a6c71a26504ca5f8b623ac",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -7131,22 +7179,22 @@
         }
     },
     {
-        "id": "64a6c4ee5e64766791ec2726",
+        "id": "64a6c0445e64766791ec1108",
         "category": "Indian Bangla",
         "director": "Unknown",
         "genre": [
-            "Action"
+            "Romance"
         ],
-        "imdbRating": "5",
+        "imdbRating": "0",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hzEvwGC7cYt50S3bBUKDmR1EcvM.jpg",
-        "releaseDate": "30-07-2010",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hzEvwGC7cYt50S3bBUKDmR1EcvM.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7s9DZZXEV38SfxiSbszEnysvQCT.jpg",
+        "releaseDate": "15-01-2010",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7s9DZZXEV38SfxiSbszEnysvQCT.jpg",
         "status": "on",
-        "storyline": "Indra attempts to rescue Anuradha, his best friend's sister, when she gets involved in an ongoing family feud, both of her brothers are killed and things take a turn for the worse.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64a6c4ee5e64766791ec2726",
-        "title": "Josh (2010)",
+        "storyline": "Good-for-nothing Shanu is in love with Pari who is set to marry Badshah. Now that Shanu's obsession for Pari is stifling, will he conquer the love of his life?",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64a6c0445e64766791ec1108",
+        "title": "Mon Amar Sudhu Tomar (2010)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -7191,29 +7239,6 @@
         "storyline": "An award-winning aging actress reflects on her life while writing a suicide note.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64a6c284ed8aad74424cfe8e",
         "title": "Iti Mrinalini: An Unfinished Letter... (2010)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "64a6c0445e64766791ec1108",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Romance"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7s9DZZXEV38SfxiSbszEnysvQCT.jpg",
-        "releaseDate": "15-01-2010",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7s9DZZXEV38SfxiSbszEnysvQCT.jpg",
-        "status": "on",
-        "storyline": "Good-for-nothing Shanu is in love with Pari who is set to marry Badshah. Now that Shanu's obsession for Pari is stifling, will he conquer the love of his life?",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64a6c0445e64766791ec1108",
-        "title": "Mon Amar Sudhu Tomar (2010)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -7270,6 +7295,29 @@
         }
     },
     {
+        "id": "64a5110fa180c44406bbf59f",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Mystery"
+        ],
+        "imdbRating": "6.1",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/txfHZAKr7kdY1MZFktJPg17RHeP.jpg",
+        "releaseDate": "10-12-2010",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/txfHZAKr7kdY1MZFktJPg17RHeP.jpg",
+        "status": "on",
+        "storyline": "By accident, more than anything else, the three find themselves beside the grave of Thomas Godwin. The grave was dug up by some miscreants for unknown reasons. The rather colorful history of Mr. Godwin makes Feluda curious to know more about the man.From the diary of Thomas' daughter Charlotte, Feluda finds that a very precious clock went to Thomas' grave with him. To his surprise, Feluda finds that another party knows about this clock and they are trying to get it aided by the letter with them. Thanks to the brilliance of the detective and the help of 'Haripodobabu', the chauffeur of Mr. Ganguli, a new introduction in this book, their plot is foiled.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64a5110fa180c44406bbf59f",
+        "title": "Gorosthane Sabdhan (2010)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "64a50e3fe8cbf276d3243713",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -7287,29 +7335,6 @@
         "storyline": "A righteous cop accepts the challenge of taking on a mob boss, little dreaming that his own father is one of the don's victims.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64a50e3fe8cbf276d3243713",
         "title": "Challenge 2 (2012)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "64a5110fa180c44406bbf59f",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Mystery"
-        ],
-        "imdbRating": "6.1",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/txfHZAKr7kdY1MZFktJPg17RHeP.jpg",
-        "releaseDate": "10-12-2010",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/txfHZAKr7kdY1MZFktJPg17RHeP.jpg",
-        "status": "on",
-        "storyline": "By accident, more than anything else, the three find themselves beside the grave of Thomas Godwin. The grave was dug up by some miscreants for unknown reasons. The rather colorful history of Mr. Godwin makes Feluda curious to know more about the man.From the diary of Thomas' daughter Charlotte, Feluda finds that a very precious clock went to Thomas' grave with him. To his surprise, Feluda finds that another party knows about this clock and they are trying to get it aided by the letter with them. Thanks to the brilliance of the detective and the help of 'Haripodobabu', the chauffeur of Mr. Ganguli, a new introduction in this book, their plot is foiled.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64a5110fa180c44406bbf59f",
-        "title": "Gorosthane Sabdhan (2010)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -7409,29 +7434,6 @@
         }
     },
     {
-        "id": "64a2c83ca180c44406bb7879",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Drama"
-        ],
-        "imdbRating": "8.1",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1YBd0Vkya5jFBhjg3Kng6SVVgPl.jpg",
-        "releaseDate": "14-10-2010",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1YBd0Vkya5jFBhjg3Kng6SVVgPl.jpg",
-        "status": "on",
-        "storyline": "When a superstar, a young director and a theatre actress come together during the making of a film, it changes them forever.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64a2c83ca180c44406bb7879",
-        "title": "Autograph (2010)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "64a2c6a8265e79f968758aec",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -7448,6 +7450,29 @@
         "storyline": "Delhi-based trans documentary filmmaker,  Abhiroop Sen, wants to make a documentary film on the life of famous jatra thespian, Chapal Bhaduri. But in doing so Sen recognises that their life resembles Chapal's life. 'Just Another Love Story' revolves around the trauma, the setbacks, and the heartache experienced by the trans community.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64a2c6a8265e79f968758aec",
         "title": "Aarekti Premer Golpo (2010)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "64a2c83ca180c44406bb7879",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Drama"
+        ],
+        "imdbRating": "8.1",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1YBd0Vkya5jFBhjg3Kng6SVVgPl.jpg",
+        "releaseDate": "14-10-2010",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1YBd0Vkya5jFBhjg3Kng6SVVgPl.jpg",
+        "status": "on",
+        "storyline": "When a superstar, a young director and a theatre actress come together during the making of a film, it changes them forever.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64a2c83ca180c44406bb7879",
+        "title": "Autograph (2010)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -7886,30 +7911,6 @@
         }
     },
     {
-        "id": "64794176c449c3edef9794df",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Mystery",
-            "Crime"
-        ],
-        "imdbRating": "7",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qHthIIE54GzNVOcfLBNinOtCpuf.jpg",
-        "releaseDate": "22-12-2022",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qHthIIE54GzNVOcfLBNinOtCpuf.jpg",
-        "status": "on",
-        "storyline": "Pradosh C. Mitter AKA Feluda, Topshe, and Lalmohan Ganguly go to Puri for vacation. One evening, the trio spot odd footprints on the sand. Later, Lalmohan goes to meet Lakshman, an astrologer who is presumably gifted with extrasensory perception. Soon they stumble upon Roopchand's dead body lying on the beach. Feluda figures out the mystery and gathers everyone at Bhujanga Niwas and tells everyone that Bilas Majumdar is actually Animesh Kumar Sarkar, a smuggler by profession. Feluda tells them that the actual Bilas Majumdar had died three weeks ago in a hospital in Nepal. Why?",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64794176c449c3edef9794df",
-        "title": "Hatyapuri (2022)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "6478cbeb54f9352bc3ab6774",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -7928,6 +7929,30 @@
         "storyline": "A con man arrives in Mumbai and becomes a mafia don.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6478cbeb54f9352bc3ab6774",
         "title": "Boss (2013)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "64794176c449c3edef9794df",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Mystery",
+            "Crime"
+        ],
+        "imdbRating": "7",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qHthIIE54GzNVOcfLBNinOtCpuf.jpg",
+        "releaseDate": "22-12-2022",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qHthIIE54GzNVOcfLBNinOtCpuf.jpg",
+        "status": "on",
+        "storyline": "Pradosh C. Mitter AKA Feluda, Topshe, and Lalmohan Ganguly go to Puri for vacation. One evening, the trio spot odd footprints on the sand. Later, Lalmohan goes to meet Lakshman, an astrologer who is presumably gifted with extrasensory perception. Soon they stumble upon Roopchand's dead body lying on the beach. Feluda figures out the mystery and gathers everyone at Bhujanga Niwas and tells everyone that Bilas Majumdar is actually Animesh Kumar Sarkar, a smuggler by profession. Feluda tells them that the actual Bilas Majumdar had died three weeks ago in a hospital in Nepal. Why?",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64794176c449c3edef9794df",
+        "title": "Hatyapuri (2022)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -8144,29 +8169,6 @@
         }
     },
     {
-        "id": "646471b03ded46a11b2db403",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Drama"
-        ],
-        "imdbRating": "6",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5oApHSmNMAygyjMClFQwWcJ6eAt.jpg",
-        "releaseDate": "12-08-2016",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5oApHSmNMAygyjMClFQwWcJ6eAt.jpg",
-        "status": "on",
-        "storyline": "Hemanta, a student of filmmaking in New York, returns to Kolkata before his mother is going to marry his uncle after his father's suicide. He receives a series of untraceable texts in riddles arising suspicion on the true nature of his father's death. He starts to lose his conscious self and plans on taking revenge upon the killers.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/646471b03ded46a11b2db403",
-        "title": "Hemanta (2016)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "6464734f905095d5b0d865b2",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -8184,6 +8186,29 @@
         "storyline": "A lonely, married woman bonds with a younger man over their shared love of unusual foods. As their excursions become more adventurous, their relationship begins to take a dark turn.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6464734f905095d5b0d865b2",
         "title": "Aamis (2019)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "646471b03ded46a11b2db403",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Drama"
+        ],
+        "imdbRating": "6",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5oApHSmNMAygyjMClFQwWcJ6eAt.jpg",
+        "releaseDate": "12-08-2016",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5oApHSmNMAygyjMClFQwWcJ6eAt.jpg",
+        "status": "on",
+        "storyline": "Hemanta, a student of filmmaking in New York, returns to Kolkata before his mother is going to marry his uncle after his father's suicide. He receives a series of untraceable texts in riddles arising suspicion on the true nature of his father's death. He starts to lose his conscious self and plans on taking revenge upon the killers.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/646471b03ded46a11b2db403",
+        "title": "Hemanta (2016)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -8235,6 +8260,29 @@
         }
     },
     {
+        "id": "6460c53d28ab50b535951df5",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Family"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uZkHyebEUZ8WBzUW6CIuNonwhZU.jpg",
+        "releaseDate": "17-01-2020",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uZkHyebEUZ8WBzUW6CIuNonwhZU.jpg",
+        "status": "on",
+        "storyline": "Gunjan, Sindur and Ashalata are three women from three different generations, who are all struggling to set themselves free from social compulsions. Tumi O Tumi revolves around the conflict between the inner and outer selves of these women, redefining the meaning of women empowerment in the process.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6460c53d28ab50b535951df5",
+        "title": "Tumi O Tumi (2020)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "6460c9f54081f84cb109070c",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -8277,29 +8325,6 @@
         "storyline": "Sujata, a housewife of an upper-middle-class family stuck between the world that is around and within her. This is the story of her world her home and her search, for her \"self\". Will she be able to find what she is looking for?",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6460c274be777c1922396c10",
         "title": "Tasher Ghawr (2020)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "6460c53d28ab50b535951df5",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Family"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uZkHyebEUZ8WBzUW6CIuNonwhZU.jpg",
-        "releaseDate": "17-01-2020",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uZkHyebEUZ8WBzUW6CIuNonwhZU.jpg",
-        "status": "on",
-        "storyline": "Gunjan, Sindur and Ashalata are three women from three different generations, who are all struggling to set themselves free from social compulsions. Tumi O Tumi revolves around the conflict between the inner and outer selves of these women, redefining the meaning of women empowerment in the process.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6460c53d28ab50b535951df5",
-        "title": "Tumi O Tumi (2020)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -8542,6 +8567,29 @@
         }
     },
     {
+        "id": "6450e518a7f4ef891c6b1893",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Comedy"
+        ],
+        "imdbRating": "3.5",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://m.media-amazon.com/images/I/71hJ-ioCGUL._RI_.jpg",
+        "releaseDate": "07-11-2014",
+        "sliderUrl": "https://m.media-amazon.com/images/I/71hJ-ioCGUL._RI_.jpg",
+        "status": "on",
+        "storyline": "The film revolves around the life of a childless couple, Arindam, a police officer and his beautiful wife, Sharmila. They have a pet dog named Pluto, who accidentally runs off on a summer afternoon. What follows afterwards in the life of this couple is what the film is all about.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6450e518a7f4ef891c6b1893",
+        "title": "Pati Parameshwar (2014)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "6450e3e8686ada11cb0ca523",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -8559,29 +8607,6 @@
         "storyline": "The story of a mysterious hotel room and how the lives of those who stay there change - for better or for worse.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6450e3e8686ada11cb0ca523",
         "title": "Room No. 103 (2015)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "6450e518a7f4ef891c6b1893",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Comedy"
-        ],
-        "imdbRating": "3.5",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://m.media-amazon.com/images/I/71hJ-ioCGUL._RI_.jpg",
-        "releaseDate": "07-11-2014",
-        "sliderUrl": "https://m.media-amazon.com/images/I/71hJ-ioCGUL._RI_.jpg",
-        "status": "on",
-        "storyline": "The film revolves around the life of a childless couple, Arindam, a police officer and his beautiful wife, Sharmila. They have a pet dog named Pluto, who accidentally runs off on a summer afternoon. What follows afterwards in the life of this couple is what the film is all about.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6450e518a7f4ef891c6b1893",
-        "title": "Pati Parameshwar (2014)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -8633,6 +8658,29 @@
         }
     },
     {
+        "id": "6443a1d2670543466ad11914",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Drama"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4GIUI1FaSxro9BKFVG1r4IVyRcW.jpg",
+        "releaseDate": "10-08-2018",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4GIUI1FaSxro9BKFVG1r4IVyRcW.jpg",
+        "status": "on",
+        "storyline": "This Bengali Feature Film centers around a socially conscious author reaching the end of his life and creative career. As his last wish, he decides to know the 'truth' of the inmates of the. The film unfolds the struggle for the existence of the deprived by the privileged class. The author gets involved in that class-struggle and continues to champion the causes of the destitute.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6443a1d2670543466ad11914",
+        "title": "Astitwa (2018)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "6444dd13734ff5e35d055108",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -8651,29 +8699,6 @@
         "storyline": "The movie revolves around Chengiz, an underworld mafia from the 1970s to the mid-90s that ruled the streets of Calcutta.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6444dd13734ff5e35d055108",
         "title": "Chengiz (2023)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "6443a1d2670543466ad11914",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Drama"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4GIUI1FaSxro9BKFVG1r4IVyRcW.jpg",
-        "releaseDate": "10-08-2018",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4GIUI1FaSxro9BKFVG1r4IVyRcW.jpg",
-        "status": "on",
-        "storyline": "This Bengali Feature Film centers around a socially conscious author reaching the end of his life and creative career. As his last wish, he decides to know the 'truth' of the inmates of the. The film unfolds the struggle for the existence of the deprived by the privileged class. The author gets involved in that class-struggle and continues to champion the causes of the destitute.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6443a1d2670543466ad11914",
-        "title": "Astitwa (2018)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -8728,6 +8753,27 @@
         }
     },
     {
+        "id": "643cccd9dd22b9ba65df06c5",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [],
+        "imdbRating": "9.5",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uPF8eyYgNAuWIkFbPh8rcre4kME.jpg",
+        "releaseDate": "11-02-2011",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uPF8eyYgNAuWIkFbPh8rcre4kME.jpg",
+        "status": "on",
+        "storyline": "Three friends with stars in their are struggling in the Kolkata film industry to make it big as actor, director and screenwriter respectively, when they hit upon the perfect idea for a film, and make it into a script. But finding a producer to finance the film proves tougher than conceiving it; so they approach a diva both for starring in the film as well as producing it. Spurned even by her and at the end of their tether, they take recourse to the only option left - to play out the plot of the film in real life, which is to kidnap the heroine to raise funds by way of ransom. But unexpected twists ensue.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/643cccd9dd22b9ba65df06c5",
+        "title": "Jiyo Kaka (2011)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "643ccea4a11f29e653791fa6",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -8769,27 +8815,6 @@
         "storyline": "A young musician and a fatso model have the same dream together, and they meet and fall in love at a bookstore. When their relationship starts to fall apart, an out-of-work magician steps in.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/643cc9dea11f29e653791f17",
         "title": "Jaani Dekha Hobe (2011)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "643cccd9dd22b9ba65df06c5",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [],
-        "imdbRating": "9.5",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uPF8eyYgNAuWIkFbPh8rcre4kME.jpg",
-        "releaseDate": "11-02-2011",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uPF8eyYgNAuWIkFbPh8rcre4kME.jpg",
-        "status": "on",
-        "storyline": "Three friends with stars in their are struggling in the Kolkata film industry to make it big as actor, director and screenwriter respectively, when they hit upon the perfect idea for a film, and make it into a script. But finding a producer to finance the film proves tougher than conceiving it; so they approach a diva both for starring in the film as well as producing it. Spurned even by her and at the end of their tether, they take recourse to the only option left - to play out the plot of the film in real life, which is to kidnap the heroine to raise funds by way of ransom. But unexpected twists ensue.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/643cccd9dd22b9ba65df06c5",
-        "title": "Jiyo Kaka (2011)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -8868,27 +8893,6 @@
         }
     },
     {
-        "id": "643692042c745a7f81f698f9",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [],
-        "imdbRating": "6.8",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wfKBYvCbERP1FMYIzvJYUuJhXcH.jpg",
-        "releaseDate": "06-07-2016",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wfKBYvCbERP1FMYIzvJYUuJhXcH.jpg",
-        "status": "on",
-        "storyline": "Kelor Kirti is a fun filled ride with a bunch of young couples. This comedy of errors involves their fun loving couples round off in a bundle of chaos and misunderstanding,when an enchanting woman enters their lives, leading them to their share of confusion they are all caught up is misunderstanding and humorous situations, which end up in chaos.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/643692042c745a7f81f698f9",
-        "title": "Kelor Kirti (2016)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "643695d87daac88a1b76b312",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -8903,6 +8907,27 @@
         "storyline": "Three generations of a family live together but they are very different from each other. The three young sons learn various lessons from life and end up as better human beings.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/643695d87daac88a1b76b312",
         "title": "Fish, Sweets & More (2013)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "643692042c745a7f81f698f9",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [],
+        "imdbRating": "6.8",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wfKBYvCbERP1FMYIzvJYUuJhXcH.jpg",
+        "releaseDate": "06-07-2016",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wfKBYvCbERP1FMYIzvJYUuJhXcH.jpg",
+        "status": "on",
+        "storyline": "Kelor Kirti is a fun filled ride with a bunch of young couples. This comedy of errors involves their fun loving couples round off in a bundle of chaos and misunderstanding,when an enchanting woman enters their lives, leading them to their share of confusion they are all caught up is misunderstanding and humorous situations, which end up in chaos.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/643692042c745a7f81f698f9",
+        "title": "Kelor Kirti (2016)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -9216,6 +9241,30 @@
         }
     },
     {
+        "id": "641adda8468e0cd6b36b0c5e",
+        "category": "Indian Bangla",
+        "director": "Unknown",
+        "genre": [
+            "Drama",
+            "Romance"
+        ],
+        "imdbRating": "7",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eGXDYPqxhwRcuRdBwt3BRU6Ge2J.jpg",
+        "releaseDate": "11-04-2014",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eGXDYPqxhwRcuRdBwt3BRU6Ge2J.jpg",
+        "status": "on",
+        "storyline": "An agonizing tale of love and desire, focusing on the difference of power, social values and respect for others among the different classes of the society.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/641adda8468e0cd6b36b0c5e",
+        "title": "Chirodini Tumi Je Amar 2 (2014)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "641adcd2468e0cd6b36b0c02",
         "category": "Indian Bangla",
         "director": "Unknown",
@@ -9240,23 +9289,24 @@
         }
     },
     {
-        "id": "641adda8468e0cd6b36b0c5e",
+        "id": "641abf97bfcad8d1553bed25",
         "category": "Indian Bangla",
         "director": "Unknown",
         "genre": [
-            "Drama",
-            "Romance"
+            "Comedy",
+            "Fantasy",
+            "Family"
         ],
-        "imdbRating": "7",
+        "imdbRating": "6.5",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eGXDYPqxhwRcuRdBwt3BRU6Ge2J.jpg",
-        "releaseDate": "11-04-2014",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eGXDYPqxhwRcuRdBwt3BRU6Ge2J.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/z8RfanoGi2NHy5hkZs7DOyNxupW.jpg",
+        "releaseDate": "12-10-2018",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/z8RfanoGi2NHy5hkZs7DOyNxupW.jpg",
         "status": "on",
-        "storyline": "An agonizing tale of love and desire, focusing on the difference of power, social values and respect for others among the different classes of the society.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/641adda8468e0cd6b36b0c5e",
-        "title": "Chirodini Tumi Je Amar 2 (2014)",
+        "storyline": "A young boy Manoj, who lives among the chaos and weirdness of his joint family, where the musician uncle feels suicidal after singing a wrong music note and a teacher who won't remember his education if he sits straight. Then there is the great-grandmother who is wreaking havoc around the house. Set in a small town in West Bengal, the story takes an interesting turn when Manoj's cow runs away and at the same time there is a group of vicious dacoits who are planning to rob the King. How things fall back into place is a story filled with drama and action and lots of laughter.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/641abf97bfcad8d1553bed25",
+        "title": "Manojder Adbhut Bari (2018)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -9283,31 +9333,6 @@
         "storyline": "A horrible accident takes place between two buses on the highway in Behrampore which includes students returning after winning their kabadi match, a newly-wed couple, a lover taking his love of life to meet his parents and a girl traveling for the very first time to the city of Kolkata - later it's revealed how lives of two couples among those passengers were connected and things take a tragic turn after the accident.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/641adccecdd88918ead628c5",
         "title": "Bojhena Shey Bojhena (2012)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "641abf97bfcad8d1553bed25",
-        "category": "Indian Bangla",
-        "director": "Unknown",
-        "genre": [
-            "Comedy",
-            "Fantasy",
-            "Family"
-        ],
-        "imdbRating": "6.5",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/z8RfanoGi2NHy5hkZs7DOyNxupW.jpg",
-        "releaseDate": "12-10-2018",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/z8RfanoGi2NHy5hkZs7DOyNxupW.jpg",
-        "status": "on",
-        "storyline": "A young boy Manoj, who lives among the chaos and weirdness of his joint family, where the musician uncle feels suicidal after singing a wrong music note and a teacher who won't remember his education if he sits straight. Then there is the great-grandmother who is wreaking havoc around the house. Set in a small town in West Bengal, the story takes an interesting turn when Manoj's cow runs away and at the same time there is a group of vicious dacoits who are planning to rob the King. How things fall back into place is a story filled with drama and action and lots of laughter.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/641abf97bfcad8d1553bed25",
-        "title": "Manojder Adbhut Bari (2018)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
