@@ -49,31 +49,6 @@
         }
     },
     {
-        "id": "6a42ab7993aed050e8dadb6a",
-        "category": "Tamil",
-        "director": "Unknown",
-        "genre": [
-            "Action",
-            "Thriller",
-            "Drama"
-        ],
-        "imdbRating": "6.3",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/n7X5JZLzqzUxwdn9Mwx9cegEnBv.jpg",
-        "releaseDate": "18-06-2026",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/n7X5JZLzqzUxwdn9Mwx9cegEnBv.jpg",
-        "status": "on",
-        "storyline": "Through both her moments of fear and bravery, a woman discovers that embracing her vulnerabilities is as vital to her inner strength as facing challenges head-on.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6a42ab7993aed050e8dadb6a",
-        "title": "Maa Inti Bangaram (2026)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "6a42ab3f93aed050e8dadabe",
         "category": "Tamil",
         "director": "Unknown",
@@ -93,6 +68,31 @@
         "storyline": "In the early 1970s, a petty criminal Kaali unwittingly involves himself with underworld thugs, catalyzing events beyond his control.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6a42ab3f93aed050e8dadabe",
         "title": "KD – The Devil (2026)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "6a42ab7993aed050e8dadb6a",
+        "category": "Tamil",
+        "director": "Unknown",
+        "genre": [
+            "Action",
+            "Thriller",
+            "Drama"
+        ],
+        "imdbRating": "6.3",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/n7X5JZLzqzUxwdn9Mwx9cegEnBv.jpg",
+        "releaseDate": "18-06-2026",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/n7X5JZLzqzUxwdn9Mwx9cegEnBv.jpg",
+        "status": "on",
+        "storyline": "Through both her moments of fear and bravery, a woman discovers that embracing her vulnerabilities is as vital to her inner strength as facing challenges head-on.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6a42ab7993aed050e8dadb6a",
+        "title": "Maa Inti Bangaram (2026)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -469,6 +469,29 @@
         }
     },
     {
+        "id": "67555e97a9c4f5ebdd1ed731",
+        "category": "Tamil",
+        "director": "Unknown",
+        "genre": [
+            "Drama"
+        ],
+        "imdbRating": "6.5",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pPIFfv9XVx2LEll9SxHAm8wvn7e.jpg",
+        "releaseDate": "29-03-2024",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pPIFfv9XVx2LEll9SxHAm8wvn7e.jpg",
+        "status": "on",
+        "storyline": "A hopeful director with a secret plan, tells the story of his movie to a well-known but imperfect producer. The Director's stories reflect and question the Producer's beliefs, leaving the Producer confused by how the stories seem to connect with his own grudges.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67555e97a9c4f5ebdd1ed731",
+        "title": "Hot Spot (2024)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "67555f511569602e7020f9c0",
         "category": "Tamil",
         "director": "Unknown",
@@ -486,6 +509,30 @@
         "storyline": "A mysterious death during work hours in an office puzzles all but only Investigator ASP Sandeep Krishna observes it as a murder.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67555f511569602e7020f9c0",
         "title": "Golam (2024)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "67555e67a9c4f5ebdd1ed729",
+        "category": "Tamil",
+        "director": "Unknown",
+        "genre": [
+            "Thriller",
+            "Drama"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5xRZbs7pSDZOHjrySBa8aXmmyiT.jpg",
+        "releaseDate": "24-05-2024",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5xRZbs7pSDZOHjrySBa8aXmmyiT.jpg",
+        "status": "on",
+        "storyline": "In 'Crime or Devil', Siddu is terrified of ghosts. He thinks a ghost haunts him, from which he had previously watched a horror movie. Later, a mentally disturbed woman enters and starts to kidnap girls. Watch to know how they both got connected! Don't miss.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67555e67a9c4f5ebdd1ed729",
+        "title": "Criminal or Devil (2024)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -543,53 +590,6 @@
         }
     },
     {
-        "id": "67555e97a9c4f5ebdd1ed731",
-        "category": "Tamil",
-        "director": "Unknown",
-        "genre": [
-            "Drama"
-        ],
-        "imdbRating": "6.5",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pPIFfv9XVx2LEll9SxHAm8wvn7e.jpg",
-        "releaseDate": "29-03-2024",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pPIFfv9XVx2LEll9SxHAm8wvn7e.jpg",
-        "status": "on",
-        "storyline": "A hopeful director with a secret plan, tells the story of his movie to a well-known but imperfect producer. The Director's stories reflect and question the Producer's beliefs, leaving the Producer confused by how the stories seem to connect with his own grudges.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67555e97a9c4f5ebdd1ed731",
-        "title": "Hot Spot (2024)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "67555e67a9c4f5ebdd1ed729",
-        "category": "Tamil",
-        "director": "Unknown",
-        "genre": [
-            "Thriller",
-            "Drama"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5xRZbs7pSDZOHjrySBa8aXmmyiT.jpg",
-        "releaseDate": "24-05-2024",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5xRZbs7pSDZOHjrySBa8aXmmyiT.jpg",
-        "status": "on",
-        "storyline": "In 'Crime or Devil', Siddu is terrified of ghosts. He thinks a ghost haunts him, from which he had previously watched a horror movie. Later, a mentally disturbed woman enters and starts to kidnap girls. Watch to know how they both got connected! Don't miss.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67555e67a9c4f5ebdd1ed729",
-        "title": "Criminal or Devil (2024)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "67555d421bd06316f74b68aa",
         "category": "Tamil",
         "director": "Unknown",
@@ -614,29 +614,6 @@
         }
     },
     {
-        "id": "67535b251bd06316f7493829",
-        "category": "Tamil",
-        "director": "Unknown",
-        "genre": [
-            "Action"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9DlAaAJC0hMDWfNJVpFmjCkwhly.jpg",
-        "releaseDate": "10-05-2024",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9DlAaAJC0hMDWfNJVpFmjCkwhly.jpg",
-        "status": "on",
-        "storyline": "Three men bound by a brotherly bond are intent on revenge.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67535b251bd06316f7493829",
-        "title": "Krishnamma (2024)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "67535dcd1bd06316f749385b",
         "category": "Tamil",
         "director": "Unknown",
@@ -653,6 +630,29 @@
         "storyline": "A village is terrorized by a demonic entity and a deadly ancient curse.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67535dcd1bd06316f749385b",
         "title": "Kalinga (2024)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "67535b251bd06316f7493829",
+        "category": "Tamil",
+        "director": "Unknown",
+        "genre": [
+            "Action"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9DlAaAJC0hMDWfNJVpFmjCkwhly.jpg",
+        "releaseDate": "10-05-2024",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9DlAaAJC0hMDWfNJVpFmjCkwhly.jpg",
+        "status": "on",
+        "storyline": "Three men bound by a brotherly bond are intent on revenge.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67535b251bd06316f7493829",
+        "title": "Krishnamma (2024)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -757,30 +757,6 @@
         }
     },
     {
-        "id": "675358acf1df135d5ee37bf1",
-        "category": "Tamil",
-        "director": "Unknown",
-        "genre": [
-            "Drama",
-            "Romance"
-        ],
-        "imdbRating": "3.5",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cRxvMJo1OgYlgphiiuX0dLwYFeV.jpg",
-        "releaseDate": "23-02-2024",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cRxvMJo1OgYlgphiiuX0dLwYFeV.jpg",
-        "status": "on",
-        "storyline": "Revolves around an uninhibited young man and his journey with finding love, pain, and confronting his past.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/675358acf1df135d5ee37bf1",
-        "title": "Siddharth Roy (2024)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "67535836a8919c414d64b1c8",
         "category": "Tamil",
         "director": "Unknown",
@@ -798,6 +774,30 @@
         "storyline": "Dismayed by corruption and violence, a virtuous police officer becomes a masked vigilante to dliver lethal justice to criminals and crooked cops alike.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67535836a8919c414d64b1c8",
         "title": "Bagheera (2024)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "675358acf1df135d5ee37bf1",
+        "category": "Tamil",
+        "director": "Unknown",
+        "genre": [
+            "Drama",
+            "Romance"
+        ],
+        "imdbRating": "3.5",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cRxvMJo1OgYlgphiiuX0dLwYFeV.jpg",
+        "releaseDate": "23-02-2024",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cRxvMJo1OgYlgphiiuX0dLwYFeV.jpg",
+        "status": "on",
+        "storyline": "Revolves around an uninhibited young man and his journey with finding love, pain, and confronting his past.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/675358acf1df135d5ee37bf1",
+        "title": "Siddharth Roy (2024)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -924,30 +924,6 @@
         }
     },
     {
-        "id": "67534f341bd06316f7493405",
-        "category": "Tamil",
-        "director": "Unknown",
-        "genre": [
-            "Drama",
-            "Comedy"
-        ],
-        "imdbRating": "6.5",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wLwHCq5RADXcTth2TBF7eUd88wx.jpg",
-        "releaseDate": "27-05-2021",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wLwHCq5RADXcTth2TBF7eUd88wx.jpg",
-        "status": "on",
-        "storyline": "Santosh suffers from a psychological problem that causes him to be insecure about his size. Struggling to find a solution, he erases the idea of marriage altogether until he meets Amrutha, with whom he falls in love.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67534f341bd06316f7493405",
-        "title": "Ek Mini Katha (2021)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "67534f36f1df135d5ee37844",
         "category": "Tamil",
         "director": "Unknown",
@@ -966,6 +942,30 @@
         "storyline": "Four brothers living in the fishing hamlet of Kumbalangi share a love-hate relationship with each other. Their relationship progresses to another level when Saji, Boney and Franky decide to help Bobby stand by his love.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67534f36f1df135d5ee37844",
         "title": "Kumbalangi Nights (2019)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "67534f341bd06316f7493405",
+        "category": "Tamil",
+        "director": "Unknown",
+        "genre": [
+            "Drama",
+            "Comedy"
+        ],
+        "imdbRating": "6.5",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wLwHCq5RADXcTth2TBF7eUd88wx.jpg",
+        "releaseDate": "27-05-2021",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wLwHCq5RADXcTth2TBF7eUd88wx.jpg",
+        "status": "on",
+        "storyline": "Santosh suffers from a psychological problem that causes him to be insecure about his size. Struggling to find a solution, he erases the idea of marriage altogether until he meets Amrutha, with whom he falls in love.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67534f341bd06316f7493405",
+        "title": "Ek Mini Katha (2021)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -1979,31 +1979,6 @@
         }
     },
     {
-        "id": "6514f9e6c5122c63e999f04b",
-        "category": "Tamil",
-        "director": "Unknown",
-        "genre": [
-            "Romance",
-            "Action",
-            "Comedy"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8s6s8PMGMDHkEPLhHiBLhaEfjFu.jpg",
-        "releaseDate": "01-09-2023",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8s6s8PMGMDHkEPLhHiBLhaEfjFu.jpg",
-        "status": "on",
-        "storyline": "A young advertisement director, who conducts business with models and entertainers, suddenly has the chance to take over the global corporation by masquerading as the fake son of a CEO. While being chased by investors who lost money because of his enterprise, he falls in love.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6514f9e6c5122c63e999f04b",
-        "title": "Kick (2023)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "65157b45bae0e7d44e904cd7",
         "category": "Tamil",
         "director": "Unknown",
@@ -2022,6 +1997,31 @@
         "storyline": "The prodigal son of a respected leader takes on two political rivals and forms bonds with their daughters.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/65157b45bae0e7d44e904cd7",
         "title": "Skanda (2023)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "6514f9e6c5122c63e999f04b",
+        "category": "Tamil",
+        "director": "Unknown",
+        "genre": [
+            "Romance",
+            "Action",
+            "Comedy"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8s6s8PMGMDHkEPLhHiBLhaEfjFu.jpg",
+        "releaseDate": "01-09-2023",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8s6s8PMGMDHkEPLhHiBLhaEfjFu.jpg",
+        "status": "on",
+        "storyline": "A young advertisement director, who conducts business with models and entertainers, suddenly has the chance to take over the global corporation by masquerading as the fake son of a CEO. While being chased by investors who lost money because of his enterprise, he falls in love.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6514f9e6c5122c63e999f04b",
+        "title": "Kick (2023)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -2124,30 +2124,6 @@
         }
     },
     {
-        "id": "64c3fa6a472a2f067db4405a",
-        "category": "Tamil",
-        "director": "Unknown",
-        "genre": [
-            "Comedy",
-            "Horror"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aautnOfweBUF74nmwRI2iSf8VdL.jpg",
-        "releaseDate": "28-07-2023",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aautnOfweBUF74nmwRI2iSf8VdL.jpg",
-        "status": "on",
-        "storyline": "Madhi and his friends hides a bag full of money and jewels in a haunted bungalow to ditch the police. When he goes to retrieve the bag, a ghost makes him play a survival game in order to leave with the bag.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64c3fa6a472a2f067db4405a",
-        "title": "DD Returns (2023)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "64f23a4df7df6943cd4385ba",
         "category": "Tamil",
         "director": "Unknown",
@@ -2165,6 +2141,30 @@
         "storyline": "An unemployed youngster gets a job that puts his life in a Topsy Turvy Game.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64f23a4df7df6943cd4385ba",
         "title": "Project C (Chapter 2) (2022)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "64c3fa6a472a2f067db4405a",
+        "category": "Tamil",
+        "director": "Unknown",
+        "genre": [
+            "Comedy",
+            "Horror"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aautnOfweBUF74nmwRI2iSf8VdL.jpg",
+        "releaseDate": "28-07-2023",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aautnOfweBUF74nmwRI2iSf8VdL.jpg",
+        "status": "on",
+        "storyline": "Madhi and his friends hides a bag full of money and jewels in a haunted bungalow to ditch the police. When he goes to retrieve the bag, a ghost makes him play a survival game in order to leave with the bag.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64c3fa6a472a2f067db4405a",
+        "title": "DD Returns (2023)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3078,6 +3078,30 @@
         }
     },
     {
+        "id": "64952b1dfa44f2127a9efcd9",
+        "category": "Tamil",
+        "director": "Unknown",
+        "genre": [
+            "Romance",
+            "Drama"
+        ],
+        "imdbRating": "8.6",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oAxAbElQyn3iR9ZAfkmYqysADNe.jpg",
+        "releaseDate": "17-06-2022",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oAxAbElQyn3iR9ZAfkmYqysADNe.jpg",
+        "status": "on",
+        "storyline": "Chef Nissim, a millennial in Mumbai, finds himself at a crossroads in his love life-- Chef Gowri is a feisty go-getter who likes to live life off the beaten path while Prajakta assures a more serene and stable life. Whether to go all-in with the spice or to choose a sweeter flavour for life, is a choice that Nissim has to make. His liberal, upper middle-class family with a mixed bag of viewpoints doesn't make his decision easier.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64952b1dfa44f2127a9efcd9",
+        "title": "Medium Spicy (2022)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "64952d1efa44f2127a9efd48",
         "category": "Tamil",
         "director": "Unknown",
@@ -3097,30 +3121,6 @@
         "storyline": "Narasimha is a man on the run with his one-year-old son. He reaches Kumbakonam and stays at the house of the village temple's dharma karta's house. But while there, he bumps into Gowri who seems to dislike him for some reason, despite being his childhood friend. A death row inmate Rami Reddy also seems to hold a grudge against Narasimha. Who is Narasimha and what did he do to make so many enemies?",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64952d1efa44f2127a9efd48",
         "title": "Jai Simha (2018)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "64952b1dfa44f2127a9efcd9",
-        "category": "Tamil",
-        "director": "Unknown",
-        "genre": [
-            "Romance",
-            "Drama"
-        ],
-        "imdbRating": "8.6",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oAxAbElQyn3iR9ZAfkmYqysADNe.jpg",
-        "releaseDate": "17-06-2022",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oAxAbElQyn3iR9ZAfkmYqysADNe.jpg",
-        "status": "on",
-        "storyline": "Chef Nissim, a millennial in Mumbai, finds himself at a crossroads in his love life-- Chef Gowri is a feisty go-getter who likes to live life off the beaten path while Prajakta assures a more serene and stable life. Whether to go all-in with the spice or to choose a sweeter flavour for life, is a choice that Nissim has to make. His liberal, upper middle-class family with a mixed bag of viewpoints doesn't make his decision easier.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64952b1dfa44f2127a9efcd9",
-        "title": "Medium Spicy (2022)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3178,27 +3178,6 @@
         }
     },
     {
-        "id": "649057d4922f798a1e0ddef4",
-        "category": "Tamil",
-        "director": "Unknown",
-        "genre": [],
-        "imdbRating": "8",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://m.media-amazon.com/images/M/MV5BNzdjMjkwMzYtY2JjZi00MDZiLTg1MjktYzAxNzE0MTdkYmU3XkEyXkFqcGdeQXVyNjkwOTg4MTA@._V1_.jpg",
-        "releaseDate": "18-06-2023",
-        "sliderUrl": "https://m.media-amazon.com/images/M/MV5BNzdjMjkwMzYtY2JjZi00MDZiLTg1MjktYzAxNzE0MTdkYmU3XkEyXkFqcGdeQXVyNjkwOTg4MTA@._V1_.jpg",
-        "status": "on",
-        "storyline": "",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/649057d4922f798a1e0ddef4",
-        "title": "Ghe Double (2023)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "64905f1086fbb919270e44c6",
         "category": "Tamil",
         "director": "Unknown",
@@ -3213,6 +3192,27 @@
         "storyline": "",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64905f1086fbb919270e44c6",
         "title": "Sanam Mere Humraaz (2023)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "649057d4922f798a1e0ddef4",
+        "category": "Tamil",
+        "director": "Unknown",
+        "genre": [],
+        "imdbRating": "8",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://m.media-amazon.com/images/M/MV5BNzdjMjkwMzYtY2JjZi00MDZiLTg1MjktYzAxNzE0MTdkYmU3XkEyXkFqcGdeQXVyNjkwOTg4MTA@._V1_.jpg",
+        "releaseDate": "18-06-2023",
+        "sliderUrl": "https://m.media-amazon.com/images/M/MV5BNzdjMjkwMzYtY2JjZi00MDZiLTg1MjktYzAxNzE0MTdkYmU3XkEyXkFqcGdeQXVyNjkwOTg4MTA@._V1_.jpg",
+        "status": "on",
+        "storyline": "",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/649057d4922f798a1e0ddef4",
+        "title": "Ghe Double (2023)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3268,27 +3268,6 @@
         }
     },
     {
-        "id": "64870d2ac9005e1e269db46f",
-        "category": "Tamil",
-        "director": "Unknown",
-        "genre": [],
-        "imdbRating": "8.6",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AeARp1bOkV0rVmD8Bzn1pdXrljR.jpg",
-        "releaseDate": "11-06-2023",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AeARp1bOkV0rVmD8Bzn1pdXrljR.jpg",
-        "status": "on",
-        "storyline": "Twelve people who gather to gamble at a house party with Rs 12 crore. But at midnight, the lights go out, and the money disappears. No one has entered the house, no one has left. The money isn't found in the house vicinity either.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64870d2ac9005e1e269db46f",
-        "title": "Gulaam Chor (2023)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "64870e3add75851c8cc27e27",
         "category": "Tamil",
         "director": "Unknown",
@@ -3305,6 +3284,27 @@
         "storyline": "A hilarious battle between Mukesh Bhambhani and his wife, Neeta.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64870e3add75851c8cc27e27",
         "title": "Char Fera Nu Chakdol (2023)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "64870d2ac9005e1e269db46f",
+        "category": "Tamil",
+        "director": "Unknown",
+        "genre": [],
+        "imdbRating": "8.6",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AeARp1bOkV0rVmD8Bzn1pdXrljR.jpg",
+        "releaseDate": "11-06-2023",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/AeARp1bOkV0rVmD8Bzn1pdXrljR.jpg",
+        "status": "on",
+        "storyline": "Twelve people who gather to gamble at a house party with Rs 12 crore. But at midnight, the lights go out, and the money disappears. No one has entered the house, no one has left. The money isn't found in the house vicinity either.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64870d2ac9005e1e269db46f",
+        "title": "Gulaam Chor (2023)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3726,6 +3726,29 @@
         }
     },
     {
+        "id": "64622a97be777c192239b0dd",
+        "category": "Tamil",
+        "director": "Unknown",
+        "genre": [
+            "Drama"
+        ],
+        "imdbRating": "9",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/twsl02wJheTJ9YQW1q5O8MWD4fa.jpg",
+        "releaseDate": "17-02-2023",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/twsl02wJheTJ9YQW1q5O8MWD4fa.jpg",
+        "status": "on",
+        "storyline": "About the journey of a father and daughter as they face obstacles and reach success, with the help of those who come to support them. It showcases the strong bond between a father and daughter and highlights the power of perseverance and support from others. The film is expected to be heartwarming and inspiring, appealing to audiences of all ages.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64622a97be777c192239b0dd",
+        "title": "Dear Vaappi (2023)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "64623427a44b9d3a075fbf83",
         "category": "Tamil",
         "director": "Unknown",
@@ -3743,29 +3766,6 @@
         "storyline": "Bogged down by failures, Harika decides to end her life. When she's about to do the deed, she comes across a mysterious pamphlet with a phone number.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64623427a44b9d3a075fbf83",
         "title": "O Kala (2023)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "64622a97be777c192239b0dd",
-        "category": "Tamil",
-        "director": "Unknown",
-        "genre": [
-            "Drama"
-        ],
-        "imdbRating": "9",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/twsl02wJheTJ9YQW1q5O8MWD4fa.jpg",
-        "releaseDate": "17-02-2023",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/twsl02wJheTJ9YQW1q5O8MWD4fa.jpg",
-        "status": "on",
-        "storyline": "About the journey of a father and daughter as they face obstacles and reach success, with the help of those who come to support them. It showcases the strong bond between a father and daughter and highlights the power of perseverance and support from others. The film is expected to be heartwarming and inspiring, appealing to audiences of all ages.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64622a97be777c192239b0dd",
-        "title": "Dear Vaappi (2023)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3823,30 +3823,6 @@
         }
     },
     {
-        "id": "645f2b31be777c1922392e2c",
-        "category": "Tamil",
-        "director": "Unknown",
-        "genre": [
-            "Action",
-            "Thriller"
-        ],
-        "imdbRating": "8.4",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5E9TjPijGlsd1nkdzEhJkxDoPHR.jpg",
-        "releaseDate": "12-05-2023",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5E9TjPijGlsd1nkdzEhJkxDoPHR.jpg",
-        "status": "on",
-        "storyline": "Siva, a police officer, has to escort a witness to the court. He learns that all the police service wants to kill the witness. An escape begins.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/645f2b31be777c1922392e2c",
-        "title": "Custody (2023)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "645f2b464081f84cb108c6bf",
         "category": "Tamil",
         "director": "Unknown",
@@ -3864,6 +3840,30 @@
         "storyline": "Mohan, an IT youngster with a snoring issue starts his life with Anu, the girl of his dreams, hiding his issue. However, trouble begins, when his snoring starts affecting his life and the health of his partner.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/645f2b464081f84cb108c6bf",
         "title": "Good Night (2023)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "645f2b31be777c1922392e2c",
+        "category": "Tamil",
+        "director": "Unknown",
+        "genre": [
+            "Action",
+            "Thriller"
+        ],
+        "imdbRating": "8.4",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5E9TjPijGlsd1nkdzEhJkxDoPHR.jpg",
+        "releaseDate": "12-05-2023",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5E9TjPijGlsd1nkdzEhJkxDoPHR.jpg",
+        "status": "on",
+        "storyline": "Siva, a police officer, has to escort a witness to the court. He learns that all the police service wants to kill the witness. An escape begins.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/645f2b31be777c1922392e2c",
+        "title": "Custody (2023)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -4202,29 +4202,6 @@
         }
     },
     {
-        "id": "644acab16d608f4a9631755c",
-        "category": "Tamil",
-        "director": "Unknown",
-        "genre": [
-            "Action"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/siuB01WPTW7f8Vb3TAd32QP8hHO.jpg",
-        "releaseDate": "03-03-2023",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/siuB01WPTW7f8Vb3TAd32QP8hHO.jpg",
-        "status": "on",
-        "storyline": "",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/644acab16d608f4a9631755c",
-        "title": "Pakalum Paathiravum (2023)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "644ad67a72c13015425031d6",
         "category": "Tamil",
         "director": "Unknown",
@@ -4243,6 +4220,29 @@
         "storyline": "Kumaresan, a police constable, gets recruited for an operation implanted to capture Perumal Vaathiyar, who leads a separatist group dedicated to fighting against the authorities for committing atrocities against innocent village women in the name of police interrogations.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/644ad67a72c13015425031d6",
         "title": "Viduthalai: Part I (2023)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "644acab16d608f4a9631755c",
+        "category": "Tamil",
+        "director": "Unknown",
+        "genre": [
+            "Action"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/siuB01WPTW7f8Vb3TAd32QP8hHO.jpg",
+        "releaseDate": "03-03-2023",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/siuB01WPTW7f8Vb3TAd32QP8hHO.jpg",
+        "status": "on",
+        "storyline": "",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/644acab16d608f4a9631755c",
+        "title": "Pakalum Paathiravum (2023)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -4372,31 +4372,6 @@
         }
     },
     {
-        "id": "644219d35b994262d68ebc0a",
-        "category": "Tamil",
-        "director": "Unknown",
-        "genre": [
-            "Drama",
-            "Romance",
-            "Thriller"
-        ],
-        "imdbRating": "7",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8hcuXysMgXrfAGrod67s6hBL5eR.jpg",
-        "releaseDate": "24-02-2023",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8hcuXysMgXrfAGrod67s6hBL5eR.jpg",
-        "status": "on",
-        "storyline": "Shiva is an RJ who is doing his thesis on airplane mechanism while Seetharama is cunning and complex. Umadevi and Vennela both fell in love with Shiva. How will Shiva untangle the love triangle and manage Seetharama Raju's twisted game?",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/644219d35b994262d68ebc0a",
-        "title": "Mr. King (2023)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "644215205b994262d68ebbcc",
         "category": "Tamil",
         "director": "Unknown",
@@ -4422,20 +4397,24 @@
         }
     },
     {
-        "id": "64420a54a5f0bcee9039b35c",
+        "id": "644219d35b994262d68ebc0a",
         "category": "Tamil",
         "director": "Unknown",
-        "genre": [],
-        "imdbRating": "8",
+        "genre": [
+            "Drama",
+            "Romance",
+            "Thriller"
+        ],
+        "imdbRating": "7",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://mymoviebazar.net/api/upload 1/others/images/gallery/1682049945698.9993.MV5BMDdlODg4MzAtMGExNS00N2ZiLWExNzUtZDQxMmI2MzhkMzE5XkEyXkFqcGdeQXVyMTMzNzIyNDc1._V1_.jpg",
-        "releaseDate": "21-04-2023",
-        "sliderUrl": "https://mymoviebazar.net/api/upload 1/others/images/gallery/1682049945698.9993.MV5BMDdlODg4MzAtMGExNS00N2ZiLWExNzUtZDQxMmI2MzhkMzE5XkEyXkFqcGdeQXVyMTMzNzIyNDc1._V1_.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8hcuXysMgXrfAGrod67s6hBL5eR.jpg",
+        "releaseDate": "24-02-2023",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8hcuXysMgXrfAGrod67s6hBL5eR.jpg",
         "status": "on",
-        "storyline": "",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64420a54a5f0bcee9039b35c",
-        "title": "Poovan (2023)",
+        "storyline": "Shiva is an RJ who is doing his thesis on airplane mechanism while Seetharama is cunning and complex. Umadevi and Vennela both fell in love with Shiva. How will Shiva untangle the love triangle and manage Seetharama Raju's twisted game?",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/644219d35b994262d68ebc0a",
+        "title": "Mr. King (2023)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -4457,6 +4436,27 @@
         "storyline": "",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64420d8ea5f0bcee9039b3cf",
         "title": "Ranga Maarthaanda (2023)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "64420a54a5f0bcee9039b35c",
+        "category": "Tamil",
+        "director": "Unknown",
+        "genre": [],
+        "imdbRating": "8",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://mymoviebazar.net/api/upload 1/others/images/gallery/1682049945698.9993.MV5BMDdlODg4MzAtMGExNS00N2ZiLWExNzUtZDQxMmI2MzhkMzE5XkEyXkFqcGdeQXVyMTMzNzIyNDc1._V1_.jpg",
+        "releaseDate": "21-04-2023",
+        "sliderUrl": "https://mymoviebazar.net/api/upload 1/others/images/gallery/1682049945698.9993.MV5BMDdlODg4MzAtMGExNS00N2ZiLWExNzUtZDQxMmI2MzhkMzE5XkEyXkFqcGdeQXVyMTMzNzIyNDc1._V1_.jpg",
+        "status": "on",
+        "storyline": "",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64420a54a5f0bcee9039b35c",
+        "title": "Poovan (2023)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -4488,30 +4488,6 @@
         }
     },
     {
-        "id": "643903649a02cefb1f3a2da8",
-        "category": "Tamil",
-        "director": "Unknown",
-        "genre": [
-            "Action",
-            "Comedy"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1jiEtPhwG8YSGnzIX27IzqKDR2y.jpg",
-        "releaseDate": "22-03-2023",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1jiEtPhwG8YSGnzIX27IzqKDR2y.jpg",
-        "status": "on",
-        "storyline": "Krishna Das, a waiter by profession, falls for Keerthi. His look alike, Dr. Sanjay Rudra, dies in an accident the night before Das loses his job and love. A series of events turn Das's life upside down and he ends up in Sanjay's place. When Das decides he wants to live life large at least for a day, he ends up in circumstances he could not have foreseen.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/643903649a02cefb1f3a2da8",
-        "title": "Das Ka Dhamki (2023)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "64390327c7eae847023441dc",
         "category": "Tamil",
         "director": "Unknown",
@@ -4530,6 +4506,30 @@
         "storyline": "Arun finds himself caught up in a crime that he has no connection to whatsoever. Following his roommate's advice, he attempts to cover up the situation with cleverness. Will he be able to extricate himself from this predicament, or will he unwittingly reveal a much larger conspiracy than he ever anticipated?",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64390327c7eae847023441dc",
         "title": "Kannai Nambathe (2023)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "643903649a02cefb1f3a2da8",
+        "category": "Tamil",
+        "director": "Unknown",
+        "genre": [
+            "Action",
+            "Comedy"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1jiEtPhwG8YSGnzIX27IzqKDR2y.jpg",
+        "releaseDate": "22-03-2023",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1jiEtPhwG8YSGnzIX27IzqKDR2y.jpg",
+        "status": "on",
+        "storyline": "Krishna Das, a waiter by profession, falls for Keerthi. His look alike, Dr. Sanjay Rudra, dies in an accident the night before Das loses his job and love. A series of events turn Das's life upside down and he ends up in Sanjay's place. When Das decides he wants to live life large at least for a day, he ends up in circumstances he could not have foreseen.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/643903649a02cefb1f3a2da8",
+        "title": "Das Ka Dhamki (2023)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -4634,29 +4634,6 @@
         }
     },
     {
-        "id": "642f3d560d1bceebdb0fdaa0",
-        "category": "Tamil",
-        "director": "Unknown",
-        "genre": [
-            "Drama"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zRsIM440rBaCxPvoFaZGDA9sBxs.jpg",
-        "releaseDate": "07-05-2022",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zRsIM440rBaCxPvoFaZGDA9sBxs.jpg",
-        "status": "on",
-        "storyline": "Najma, a young nurse and recent widow, is staying alone in the midst of her “iddah” - a four month mourning period where she must remain at home and avoid being seen by males - when Surya, a young man who has been stabbed, falls at her door. Caught between modernity and tradition, a burqa-clad Najma decides to hide and treat the wounded Surya, whose philosophical inquiries and attraction to her cause Najma to question her own religious customs.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/642f3d560d1bceebdb0fdaa0",
-        "title": "Burqa (2022)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "642fb48bd6588189d52fc72c",
         "category": "Tamil",
         "director": "Unknown",
@@ -4674,6 +4651,29 @@
         "storyline": "During the British rule in India, Arakeshwara, an air force soldier and son of a freedom fighter Amareshwara,due to unavoidable circumstances, kills Khaleed, the don of Amarapura and thus gets trapped in the mafia world and later becomes the king of the underworld. However, trouble ensues for Arakeshwara as he has to deal with his rivals and Bhargav Bhakshi, a cop sent by the British to eradicate him and the underworld.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/642fb48bd6588189d52fc72c",
         "title": "Kabzaa (2023)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "642f3d560d1bceebdb0fdaa0",
+        "category": "Tamil",
+        "director": "Unknown",
+        "genre": [
+            "Drama"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zRsIM440rBaCxPvoFaZGDA9sBxs.jpg",
+        "releaseDate": "07-05-2022",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zRsIM440rBaCxPvoFaZGDA9sBxs.jpg",
+        "status": "on",
+        "storyline": "Najma, a young nurse and recent widow, is staying alone in the midst of her “iddah” - a four month mourning period where she must remain at home and avoid being seen by males - when Surya, a young man who has been stabbed, falls at her door. Caught between modernity and tradition, a burqa-clad Najma decides to hide and treat the wounded Surya, whose philosophical inquiries and attraction to her cause Najma to question her own religious customs.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/642f3d560d1bceebdb0fdaa0",
+        "title": "Burqa (2022)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -5055,29 +5055,6 @@
         }
     },
     {
-        "id": "6409dd91cba06f35edaef2ea",
-        "category": "Tamil",
-        "director": "Unknown",
-        "genre": [
-            "Drama"
-        ],
-        "imdbRating": "0",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mmQrKxfQaWBAlxqapOasLHuy4oE.jpg",
-        "releaseDate": "20-05-2022",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mmQrKxfQaWBAlxqapOasLHuy4oE.jpg",
-        "status": "on",
-        "storyline": "",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6409dd91cba06f35edaef2ea",
-        "title": "Varayan (2022)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "6409de7f2009f50dbad90122",
         "category": "Tamil",
         "director": "Unknown",
@@ -5095,6 +5072,29 @@
         "storyline": "",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6409de7f2009f50dbad90122",
         "title": "Kannitheevu (2023)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "6409dd91cba06f35edaef2ea",
+        "category": "Tamil",
+        "director": "Unknown",
+        "genre": [
+            "Drama"
+        ],
+        "imdbRating": "0",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mmQrKxfQaWBAlxqapOasLHuy4oE.jpg",
+        "releaseDate": "20-05-2022",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mmQrKxfQaWBAlxqapOasLHuy4oE.jpg",
+        "status": "on",
+        "storyline": "",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6409dd91cba06f35edaef2ea",
+        "title": "Varayan (2022)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -5278,27 +5278,6 @@
         }
     },
     {
-        "id": "640347a5a261d50951d973d5",
-        "category": "Tamil",
-        "director": "Unknown",
-        "genre": [],
-        "imdbRating": "8",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjA5NTdlMWEtZjFiZi00NGU5LTkwMDAtYjI4OTQ3YzhkM2NhXkEyXkFqcGdeQXVyMTI1NDEyNTM5._V1_FMjpg_UX1000_.jpg",
-        "releaseDate": "03-03-2023",
-        "sliderUrl": "https://m.media-amazon.com/images/M/MV5BZjA5NTdlMWEtZjFiZi00NGU5LTkwMDAtYjI4OTQ3YzhkM2NhXkEyXkFqcGdeQXVyMTI1NDEyNTM5._V1_FMjpg_UX1000_.jpg",
-        "status": "on",
-        "storyline": "",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/640347a5a261d50951d973d5",
-        "title": "Vasantha Kokila (2023)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "6402e49aa261d50951d95e42",
         "category": "Tamil",
         "director": "Unknown",
@@ -5316,6 +5295,27 @@
         "storyline": "Batra family has just four days left to vacate their house of 34 years. Amidst the mayhem, uncertainties of the future, insecurities and secrets surface.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6402e49aa261d50951d95e42",
         "title": "Raundal (2023)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "640347a5a261d50951d973d5",
+        "category": "Tamil",
+        "director": "Unknown",
+        "genre": [],
+        "imdbRating": "8",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjA5NTdlMWEtZjFiZi00NGU5LTkwMDAtYjI4OTQ3YzhkM2NhXkEyXkFqcGdeQXVyMTI1NDEyNTM5._V1_FMjpg_UX1000_.jpg",
+        "releaseDate": "03-03-2023",
+        "sliderUrl": "https://m.media-amazon.com/images/M/MV5BZjA5NTdlMWEtZjFiZi00NGU5LTkwMDAtYjI4OTQ3YzhkM2NhXkEyXkFqcGdeQXVyMTI1NDEyNTM5._V1_FMjpg_UX1000_.jpg",
+        "status": "on",
+        "storyline": "",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/640347a5a261d50951d973d5",
+        "title": "Vasantha Kokila (2023)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",

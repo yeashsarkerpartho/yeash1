@@ -1,5 +1,30 @@
 [
     {
+        "id": "6b1a970fa1a03d8c4bed134b",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Animation",
+            "Adventure",
+            "Fantasy"
+        ],
+        "imdbRating": "8.33",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+        "releaseDate": "22-10-2026",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+        "status": "on",
+        "storyline": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6b1a970fa1a03d8c4bed134b",
+        "title": "Wildwood (2026)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "6b018015f554724658335c13",
         "category": "Animation",
         "director": "Unknown",
@@ -367,6 +392,30 @@
         }
     },
     {
+        "id": "689a10e78edb3a5fbbde09b0",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Animation",
+            "Science Fiction"
+        ],
+        "imdbRating": "7.21",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/s2wFHOqAkR50O8AZmztNMLjiy8O.jpg",
+        "releaseDate": "21-04-2005",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/s2wFHOqAkR50O8AZmztNMLjiy8O.jpg",
+        "status": "on",
+        "storyline": "A rag doll fights a monster that has been stealing the souls of his people.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/689a10e78edb3a5fbbde09b0",
+        "title": "9 (2005)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "689b01868edb3a5fbbde73ec",
         "category": "Animation",
         "director": "Unknown",
@@ -385,30 +434,6 @@
         "storyline": "When Papa Smurf is mysteriously taken by evil wizards, Razamel and Gargamel, Smurfette leads the Smurfs on a mission into the real world to save him. With the help of new friends, the Smurfs must discover what defines their destiny to save the universe.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/689b01868edb3a5fbbde73ec",
         "title": "Smurfs (2025)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "689a10e78edb3a5fbbde09b0",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Animation",
-            "Science Fiction"
-        ],
-        "imdbRating": "7.21",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/s2wFHOqAkR50O8AZmztNMLjiy8O.jpg",
-        "releaseDate": "21-04-2005",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/s2wFHOqAkR50O8AZmztNMLjiy8O.jpg",
-        "status": "on",
-        "storyline": "A rag doll fights a monster that has been stealing the souls of his people.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/689a10e78edb3a5fbbde09b0",
-        "title": "9 (2005)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -517,31 +542,6 @@
         }
     },
     {
-        "id": "6857c9188edb3a5fbbbd05bd",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Animation",
-            "Comedy",
-            "TV Movie"
-        ],
-        "imdbRating": "7.5",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qjG4GAsQ89NpYzVtZ06aClxu5aG.jpg",
-        "releaseDate": "24-05-2024",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qjG4GAsQ89NpYzVtZ06aClxu5aG.jpg",
-        "status": "on",
-        "storyline": "The advent of new weight loss drugs has a huge impact on everyone in South Park. When Cartman is denied access to the life-changing medicine, the kids jump into action.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6857c9188edb3a5fbbbd05bd",
-        "title": "South Park: The End of Obesity (2024)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "6857c9538edb3a5fbbbd0633",
         "category": "Animation",
         "director": "Unknown",
@@ -560,6 +560,31 @@
         "storyline": "In 1985, the murder of a government-sponsored superhero draws his outlawed colleagues out of retirement and into a mystery that threatens to upend their personal lives and the world itself.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6857c9538edb3a5fbbbd0633",
         "title": "Watchmen: Chapter I (2024)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "6857c9188edb3a5fbbbd05bd",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Animation",
+            "Comedy",
+            "TV Movie"
+        ],
+        "imdbRating": "7.5",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qjG4GAsQ89NpYzVtZ06aClxu5aG.jpg",
+        "releaseDate": "24-05-2024",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qjG4GAsQ89NpYzVtZ06aClxu5aG.jpg",
+        "status": "on",
+        "storyline": "The advent of new weight loss drugs has a huge impact on everyone in South Park. When Cartman is denied access to the life-changing medicine, the kids jump into action.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6857c9188edb3a5fbbbd05bd",
+        "title": "South Park: The End of Obesity (2024)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -592,25 +617,26 @@
         }
     },
     {
-        "id": "6857c8548edb3a5fbbbd0296",
+        "id": "6857c8348edb3a5fbbbd021a",
         "category": "Animation",
         "director": "Unknown",
         "genre": [
             "Animation",
+            "Family",
             "Comedy",
-            "Adventure",
-            "Family"
+            "Music",
+            "TV Movie"
         ],
-        "imdbRating": "6.4",
+        "imdbRating": "7.6",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bYa20LYAZ3Q7lKXtLYybo0yWWTN.jpg",
-        "releaseDate": "01-11-2024",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bYa20LYAZ3Q7lKXtLYybo0yWWTN.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wV0nNtlL0nxgse8llRi7SypkCQI.jpg",
+        "releaseDate": "06-06-2024",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wV0nNtlL0nxgse8llRi7SypkCQI.jpg",
         "status": "on",
-        "storyline": "A porcine bounty hunter accepts his next hit: Pickles, a naive, ebullient elephant. Though he initially sets out to capture the perky pachyderm, the unlikely pair find themselves crisscrossing the globe on an adventure that brings out the best in both of them.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6857c8548edb3a5fbbbd0296",
-        "title": "Hitpig! (2024)",
+        "storyline": "When thrill-seeker Cricket tricks his family into taking a \"road trip\" in space, chaos in the cosmos quickly ensues. Despite growing frustrations between Cricket and his dad, Bill, the two must learn to appreciate each other's unique perspectives in order to prevent Big City from being destroyed by an interstellar disaster.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6857c8348edb3a5fbbbd021a",
+        "title": "Big City Greens the Movie: Spacecation (2024)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -644,6 +670,32 @@
         }
     },
     {
+        "id": "6857c8548edb3a5fbbbd0296",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Animation",
+            "Comedy",
+            "Adventure",
+            "Family"
+        ],
+        "imdbRating": "6.4",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bYa20LYAZ3Q7lKXtLYybo0yWWTN.jpg",
+        "releaseDate": "01-11-2024",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bYa20LYAZ3Q7lKXtLYybo0yWWTN.jpg",
+        "status": "on",
+        "storyline": "A porcine bounty hunter accepts his next hit: Pickles, a naive, ebullient elephant. Though he initially sets out to capture the perky pachyderm, the unlikely pair find themselves crisscrossing the globe on an adventure that brings out the best in both of them.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6857c8548edb3a5fbbbd0296",
+        "title": "Hitpig! (2024)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "6857c80c8edb3a5fbbbd01a0",
         "category": "Animation",
         "director": "Unknown",
@@ -662,33 +714,6 @@
         "storyline": "Charlie, a wise-cracking, homeless, American orphan is magically transported to the ancient Chinese kingdom of Sanxingdui, where a colorful team of superheroes need his help to defend the city from a brutal conqueror. Charlie joins the heroes, and secretly schemes to steal the priceless golden masks that grant them their powers.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6857c80c8edb3a5fbbbd01a0",
         "title": "Heroes of the Golden Mask (2023)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "6857c8348edb3a5fbbbd021a",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Animation",
-            "Family",
-            "Comedy",
-            "Music",
-            "TV Movie"
-        ],
-        "imdbRating": "7.6",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wV0nNtlL0nxgse8llRi7SypkCQI.jpg",
-        "releaseDate": "06-06-2024",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wV0nNtlL0nxgse8llRi7SypkCQI.jpg",
-        "status": "on",
-        "storyline": "When thrill-seeker Cricket tricks his family into taking a \"road trip\" in space, chaos in the cosmos quickly ensues. Despite growing frustrations between Cricket and his dad, Bill, the two must learn to appreciate each other's unique perspectives in order to prevent Big City from being destroyed by an interstellar disaster.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6857c8348edb3a5fbbbd021a",
-        "title": "Big City Greens the Movie: Spacecation (2024)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -1026,31 +1051,6 @@
         }
     },
     {
-        "id": "67530b07a9c4f5ebdd1c21c3",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Animation",
-            "Fantasy",
-            "Family"
-        ],
-        "imdbRating": "7.1",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yutiEZ7taGDNau2jGjKIdDwQpDw.jpg",
-        "releaseDate": "17-05-2024",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yutiEZ7taGDNau2jGjKIdDwQpDw.jpg",
-        "status": "on",
-        "storyline": "Thelma dreams of being a glamorous unicorn. Then in a rare pink and glitter-filled moment of fate, Thelma's wish comes true. She rises to instant international stardom, but at an unexpected cost. After a while, Thelma realizes that she was happier as her ordinary, sparkle-free self. So she ditches her horn, scrubs off her sparkles, and returns home, where her best friend is waiting for her with a hug.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67530b07a9c4f5ebdd1c21c3",
-        "title": "Thelma the Unicorn (2024)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "67530afc1569602e701e411e",
         "category": "Animation",
         "director": "Unknown",
@@ -1069,6 +1069,31 @@
         "storyline": "After a shipwreck, an intelligent robot called Roz is stranded on an uninhabited island. To survive the harsh environment, Roz bonds with the island's animals and cares for an orphaned baby goose.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67530afc1569602e701e411e",
         "title": "The Wild Robot (2024)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "67530b07a9c4f5ebdd1c21c3",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Animation",
+            "Fantasy",
+            "Family"
+        ],
+        "imdbRating": "7.1",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yutiEZ7taGDNau2jGjKIdDwQpDw.jpg",
+        "releaseDate": "17-05-2024",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yutiEZ7taGDNau2jGjKIdDwQpDw.jpg",
+        "status": "on",
+        "storyline": "Thelma dreams of being a glamorous unicorn. Then in a rare pink and glitter-filled moment of fate, Thelma's wish comes true. She rises to instant international stardom, but at an unexpected cost. After a while, Thelma realizes that she was happier as her ordinary, sparkle-free self. So she ditches her horn, scrubs off her sparkles, and returns home, where her best friend is waiting for her with a hug.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67530b07a9c4f5ebdd1c21c3",
+        "title": "Thelma the Unicorn (2024)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -1103,32 +1128,6 @@
         }
     },
     {
-        "id": "675309f6a9c4f5ebdd1c2107",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Adventure",
-            "Animation",
-            "Comedy",
-            "Family"
-        ],
-        "imdbRating": "4.8",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3l7rxplrgFwtAtNIUbXIVx4c3C0.jpg",
-        "releaseDate": "15-03-2024",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3l7rxplrgFwtAtNIUbXIVx4c3C0.jpg",
-        "status": "on",
-        "storyline": "A young adventurous panda travels from China to Africa to rescue his best friend, Jielong the Dragon, who has been kidnapped. On his journey, he discovers a strange amazing new world of mountains, deserts and jungles.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/675309f6a9c4f5ebdd1c2107",
-        "title": "Panda Bear in Africa (2024)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "67530a0c1569602e701e40aa",
         "category": "Animation",
         "director": "Unknown",
@@ -1148,6 +1147,32 @@
         "storyline": "When Bikini Bottom is scooped from the ocean, scientific squirrel Sandy Cheeks and her pal SpongeBob SquarePants saddle up for Texas to save their town.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67530a0c1569602e701e40aa",
         "title": "Saving Bikini Bottom: The Sandy Cheeks Movie (2024)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "675309f6a9c4f5ebdd1c2107",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Adventure",
+            "Animation",
+            "Comedy",
+            "Family"
+        ],
+        "imdbRating": "4.8",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3l7rxplrgFwtAtNIUbXIVx4c3C0.jpg",
+        "releaseDate": "15-03-2024",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3l7rxplrgFwtAtNIUbXIVx4c3C0.jpg",
+        "status": "on",
+        "storyline": "A young adventurous panda travels from China to Africa to rescue his best friend, Jielong the Dragon, who has been kidnapped. On his journey, he discovers a strange amazing new world of mountains, deserts and jungles.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/675309f6a9c4f5ebdd1c2107",
+        "title": "Panda Bear in Africa (2024)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -1365,31 +1390,6 @@
         }
     },
     {
-        "id": "675304aaa8919c414d6429db",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Animation",
-            "Action",
-            "Fantasy"
-        ],
-        "imdbRating": "7.59",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/etbHJxil0wHvYOCmibzFLsMcl2C.jpg",
-        "releaseDate": "05-06-2024",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/etbHJxil0wHvYOCmibzFLsMcl2C.jpg",
-        "status": "on",
-        "storyline": "It's the ultimate showdown. The toughest fighters from \"Baki Hanma\" and \"Kengan Ashura\" clash in this unprecedented, hard-hitting martial arts crossover.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/675304aaa8919c414d6429db",
-        "title": "Baki Hanma VS Kengan Ashura (2024)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "675304a41bd06316f748b010",
         "category": "Animation",
         "director": "Unknown",
@@ -1408,6 +1408,31 @@
         "storyline": "11-year-old gaming enthusiast Hedvig finds her life turned upside down when she is forced to replace her father as the town’s superhero much earlier than expected. But Hedvig is no superhero, and the challenges are far greater than her coaching father anticipated.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/675304a41bd06316f748b010",
         "title": "Just Super (2022)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "675304aaa8919c414d6429db",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Animation",
+            "Action",
+            "Fantasy"
+        ],
+        "imdbRating": "7.59",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/etbHJxil0wHvYOCmibzFLsMcl2C.jpg",
+        "releaseDate": "05-06-2024",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/etbHJxil0wHvYOCmibzFLsMcl2C.jpg",
+        "status": "on",
+        "storyline": "It's the ultimate showdown. The toughest fighters from \"Baki Hanma\" and \"Kengan Ashura\" clash in this unprecedented, hard-hitting martial arts crossover.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/675304aaa8919c414d6429db",
+        "title": "Baki Hanma VS Kengan Ashura (2024)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -1492,31 +1517,6 @@
         }
     },
     {
-        "id": "67530440a6f679272b2aca14",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Comedy",
-            "Adventure",
-            "Animation"
-        ],
-        "imdbRating": "6.6",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xWv5pUwyf96MDImATZYx0toI7T7.jpg",
-        "releaseDate": "13-04-2018",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xWv5pUwyf96MDImATZYx0toI7T7.jpg",
-        "status": "on",
-        "storyline": "Shin-chan is all set to challenge Kung Fu in the Chinatown of Kasukabe city, known as Aiyā Town.  He and the Kasukabe Defence Force are going to put up a totally no-stunt Kung Fu challenge on the stage.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67530440a6f679272b2aca14",
-        "title": "Crayon Shin-chan: Burst Serving! Kung Fu Boys ~Ramen Rebellion~ (2018)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "6753043ea8919c414d64290f",
         "category": "Animation",
         "director": "Unknown",
@@ -1535,6 +1535,31 @@
         "storyline": "Quebec, 1956. The impulsive and headstrong Nelly Maloye, a novice private eye, joins the methodical and pragmatic Simon Picard, a research scientist in a dubious quest to prove the existence of the elusive Yeti. The brave-hearted heroes come face-to-face with countless dangers during their trek through the heart of the Himalayas.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6753043ea8919c414d64290f",
         "title": "Mission Kathmandu: The Adventures of Nelly & Simon (2017)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "67530440a6f679272b2aca14",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Comedy",
+            "Adventure",
+            "Animation"
+        ],
+        "imdbRating": "6.6",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xWv5pUwyf96MDImATZYx0toI7T7.jpg",
+        "releaseDate": "13-04-2018",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xWv5pUwyf96MDImATZYx0toI7T7.jpg",
+        "status": "on",
+        "storyline": "Shin-chan is all set to challenge Kung Fu in the Chinatown of Kasukabe city, known as Aiyā Town.  He and the Kasukabe Defence Force are going to put up a totally no-stunt Kung Fu challenge on the stage.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/67530440a6f679272b2aca14",
+        "title": "Crayon Shin-chan: Burst Serving! Kung Fu Boys ~Ramen Rebellion~ (2018)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -1749,25 +1774,24 @@
         }
     },
     {
-        "id": "661b6bd82ae431d7474b453d",
+        "id": "661b6bf2436572cf06f0da27",
         "category": "Animation",
         "director": "Unknown",
         "genre": [
             "Animation",
             "Comedy",
-            "Family",
-            "Romance"
+            "Science Fiction"
         ],
-        "imdbRating": "7",
+        "imdbRating": "5.39",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dYubl9T67KKgggQUawHs0xYMWEU.jpg",
-        "releaseDate": "27-10-2023",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dYubl9T67KKgggQUawHs0xYMWEU.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fko8CPrnspewLXgFUlUkivyvpHX.jpg",
+        "releaseDate": "29-03-2024",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fko8CPrnspewLXgFUlUkivyvpHX.jpg",
         "status": "on",
-        "storyline": "Two crabs embark on an epic journey to get home after a storm sweeps them away. Their courage soon unites their families, paving the way for great summers to come.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/661b6bd82ae431d7474b453d",
-        "title": "Under the Boardwalk (2023)",
+        "storyline": "Megamind's former villain team, The Doom Syndicate, has returned. Our newly crowned blue hero must now keep up evil appearances until he can assemble his friends (Roxanne, Ol' Chum and Keiko) to stop his former evil teammates from launching Metro City to the Moon.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/661b6bf2436572cf06f0da27",
+        "title": "Megamind vs. the Doom Syndicate (2024)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -1799,24 +1823,25 @@
         }
     },
     {
-        "id": "661b6bf2436572cf06f0da27",
+        "id": "661b6bd82ae431d7474b453d",
         "category": "Animation",
         "director": "Unknown",
         "genre": [
             "Animation",
             "Comedy",
-            "Science Fiction"
+            "Family",
+            "Romance"
         ],
-        "imdbRating": "5.39",
+        "imdbRating": "7",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fko8CPrnspewLXgFUlUkivyvpHX.jpg",
-        "releaseDate": "29-03-2024",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fko8CPrnspewLXgFUlUkivyvpHX.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dYubl9T67KKgggQUawHs0xYMWEU.jpg",
+        "releaseDate": "27-10-2023",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dYubl9T67KKgggQUawHs0xYMWEU.jpg",
         "status": "on",
-        "storyline": "Megamind's former villain team, The Doom Syndicate, has returned. Our newly crowned blue hero must now keep up evil appearances until he can assemble his friends (Roxanne, Ol' Chum and Keiko) to stop his former evil teammates from launching Metro City to the Moon.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/661b6bf2436572cf06f0da27",
-        "title": "Megamind vs. the Doom Syndicate (2024)",
+        "storyline": "Two crabs embark on an epic journey to get home after a storm sweeps them away. Their courage soon unites their families, paving the way for great summers to come.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/661b6bd82ae431d7474b453d",
+        "title": "Under the Boardwalk (2023)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -2485,30 +2510,6 @@
         }
     },
     {
-        "id": "64d4ec667c4ec45a7468609b",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Animation",
-            "Comedy"
-        ],
-        "imdbRating": "7.5",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cqWXH5rYHTD32I5RY6pHR828BrO.jpg",
-        "releaseDate": "13-07-2022",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cqWXH5rYHTD32I5RY6pHR828BrO.jpg",
-        "status": "on",
-        "storyline": "A drought has brought the town of South Park to the brink of disaster.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64d4ec667c4ec45a7468609b",
-        "title": "South Park the Streaming Wars Part 2 (2022)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "64d4f7b2331e9ee50b3be7fe",
         "category": "Animation",
         "director": "Unknown",
@@ -2534,23 +2535,23 @@
         }
     },
     {
-        "id": "64d4e550ad5ce85d7f085ae2",
+        "id": "64d4ec667c4ec45a7468609b",
         "category": "Animation",
         "director": "Unknown",
         "genre": [
             "Animation",
             "Comedy"
         ],
-        "imdbRating": "7.25",
+        "imdbRating": "7.5",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tS0PedvA2mFO9VCHYwQpaU1K36U.jpg",
-        "releaseDate": "30-06-1999",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tS0PedvA2mFO9VCHYwQpaU1K36U.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cqWXH5rYHTD32I5RY6pHR828BrO.jpg",
+        "releaseDate": "13-07-2022",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cqWXH5rYHTD32I5RY6pHR828BrO.jpg",
         "status": "on",
-        "storyline": "When the four boys see an R-rated movie featuring Canadians Terrance and Philip, they are pronounced \"corrupted\", and their parents pressure the United States to wage war against Canada.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64d4e550ad5ce85d7f085ae2",
-        "title": "South Park: Bigger, Longer & Uncut (1999)",
+        "storyline": "A drought has brought the town of South Park to the brink of disaster.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64d4ec667c4ec45a7468609b",
+        "title": "South Park the Streaming Wars Part 2 (2022)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -2576,6 +2577,30 @@
         "storyline": "If Stan, Kyle and Cartman could just work together, they could go back in time to make sure Covid never happened. But traveling back to the past seems to be the easy answer until they meet Victor Chaos.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64d4e55251a3f7a664076266",
         "title": "South Park: Post COVID: The Return of COVID (2021)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "64d4e550ad5ce85d7f085ae2",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Animation",
+            "Comedy"
+        ],
+        "imdbRating": "7.25",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tS0PedvA2mFO9VCHYwQpaU1K36U.jpg",
+        "releaseDate": "30-06-1999",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tS0PedvA2mFO9VCHYwQpaU1K36U.jpg",
+        "status": "on",
+        "storyline": "When the four boys see an R-rated movie featuring Canadians Terrance and Philip, they are pronounced \"corrupted\", and their parents pressure the United States to wage war against Canada.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64d4e550ad5ce85d7f085ae2",
+        "title": "South Park: Bigger, Longer & Uncut (1999)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -2840,31 +2865,6 @@
         }
     },
     {
-        "id": "64b8303c46e150397a514ddd",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Animation",
-            "Adventure",
-            "Family"
-        ],
-        "imdbRating": "6",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7RXXQxM4ZlmoiqQD053k8GFyegR.jpg",
-        "releaseDate": "18-07-2013",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7RXXQxM4ZlmoiqQD053k8GFyegR.jpg",
-        "status": "on",
-        "storyline": "A half-striped zebra is blamed for the drought and leaves his herd in search of his missing stripes. He is joined on his quest by an overprotective wildebeest and a flamboyant ostrich; they defeat the tyrannical leopard and save his herd.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64b8303c46e150397a514ddd",
-        "title": "Khumba (2013)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "64b8eff313162a2e5a76c641",
         "category": "Animation",
         "director": "Unknown",
@@ -2883,6 +2883,31 @@
         "storyline": "A scheming raccoon fools a mismatched family of forest creatures into helping him repay a debt of food, by invading the new suburban sprawl that popped up while they were hibernating – and learns a lesson about family himself.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64b8eff313162a2e5a76c641",
         "title": "Over the Hedge (2006)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "64b8303c46e150397a514ddd",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Animation",
+            "Adventure",
+            "Family"
+        ],
+        "imdbRating": "6",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7RXXQxM4ZlmoiqQD053k8GFyegR.jpg",
+        "releaseDate": "18-07-2013",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7RXXQxM4ZlmoiqQD053k8GFyegR.jpg",
+        "status": "on",
+        "storyline": "A half-striped zebra is blamed for the drought and leaves his herd in search of his missing stripes. He is joined on his quest by an overprotective wildebeest and a flamboyant ostrich; they defeat the tyrannical leopard and save his herd.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64b8303c46e150397a514ddd",
+        "title": "Khumba (2013)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -2942,32 +2967,6 @@
         }
     },
     {
-        "id": "64b56d9b3044f942a44309f5",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Animation",
-            "Comedy",
-            "Family",
-            "Fantasy"
-        ],
-        "imdbRating": "6.79",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKFgwQnR5q08UFsAvtoYyTIiHyj.jpg",
-        "releaseDate": "21-09-2015",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKFgwQnR5q08UFsAvtoYyTIiHyj.jpg",
-        "status": "on",
-        "storyline": "When the old-old-old-fashioned vampire Vlad arrives at the hotel for an impromptu family get-together, Hotel Transylvania is in for a collision of supernatural old-school and modern day cool.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64b56d9b3044f942a44309f5",
-        "title": "Hotel Transylvania 2 (2015)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "64b56da0bfdfac887d7c0f95",
         "category": "Animation",
         "director": "Unknown",
@@ -2987,6 +2986,32 @@
         "storyline": "Dracula, Mavis, Johnny and the rest of the Drac Pack take a vacation on a luxury Monster Cruise Ship, where Dracula falls in love with the ship’s captain, Ericka, who’s secretly a descendant of Abraham Van Helsing, the notorious monster slayer.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64b56da0bfdfac887d7c0f95",
         "title": "Hotel Transylvania 3: Summer Vacation (2018)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "64b56d9b3044f942a44309f5",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Animation",
+            "Comedy",
+            "Family",
+            "Fantasy"
+        ],
+        "imdbRating": "6.79",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKFgwQnR5q08UFsAvtoYyTIiHyj.jpg",
+        "releaseDate": "21-09-2015",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kKFgwQnR5q08UFsAvtoYyTIiHyj.jpg",
+        "status": "on",
+        "storyline": "When the old-old-old-fashioned vampire Vlad arrives at the hotel for an impromptu family get-together, Hotel Transylvania is in for a collision of supernatural old-school and modern day cool.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64b56d9b3044f942a44309f5",
+        "title": "Hotel Transylvania 2 (2015)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3203,6 +3228,32 @@
         }
     },
     {
+        "id": "649ebc94265e79f968747c63",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Animation",
+            "Adventure",
+            "Family",
+            "Fantasy"
+        ],
+        "imdbRating": "7",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eeJjd9JU2Mdj9d7nWRFLWlrcExi.jpg",
+        "releaseDate": "02-03-2023",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eeJjd9JU2Mdj9d7nWRFLWlrcExi.jpg",
+        "status": "on",
+        "storyline": "Mavka — a Soul of the Forest and its Warden — faces an impossible choice between love and her duty as guardian to the Heart of the Forest, when she falls in love with a human — the talented young musician Lukas.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/649ebc94265e79f968747c63",
+        "title": "Mavka: The Forest Song (2023)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "649e93c7815ae74983f8c93c",
         "category": "Animation",
         "director": "Unknown",
@@ -3223,32 +3274,6 @@
         "storyline": "A knight framed for a tragic crime teams with a scrappy, shape-shifting teen to prove his innocence. But what if she's the monster he's sworn to destroy?",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/649e93c7815ae74983f8c93c",
         "title": "Nimona (2023)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "649ebc94265e79f968747c63",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Animation",
-            "Adventure",
-            "Family",
-            "Fantasy"
-        ],
-        "imdbRating": "7",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eeJjd9JU2Mdj9d7nWRFLWlrcExi.jpg",
-        "releaseDate": "02-03-2023",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eeJjd9JU2Mdj9d7nWRFLWlrcExi.jpg",
-        "status": "on",
-        "storyline": "Mavka — a Soul of the Forest and its Warden — faces an impossible choice between love and her duty as guardian to the Heart of the Forest, when she falls in love with a human — the talented young musician Lukas.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/649ebc94265e79f968747c63",
-        "title": "Mavka: The Forest Song (2023)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -3361,6 +3386,32 @@
         }
     },
     {
+        "id": "649aa10b1b33afd92b81b4ce",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Action",
+            "Animation",
+            "Science Fiction",
+            "Fantasy"
+        ],
+        "imdbRating": "6.6",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8lGGLnHjXBDglmLK29uJCVdPJ7N.jpg",
+        "releaseDate": "12-08-2011",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8lGGLnHjXBDglmLK29uJCVdPJ7N.jpg",
+        "status": "on",
+        "storyline": "The story follows a boy named Quon and others who suddenly wake up with supernatural powers.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/649aa10b1b33afd92b81b4ce",
+        "title": "Towa no Quon 3: The Complicity of Dreams (2011)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "649aa0f31b33afd92b81b4c6",
         "category": "Animation",
         "director": "Unknown",
@@ -3406,32 +3457,6 @@
         "storyline": "This story follows a boy named Quon and his friends, who are \"Attractors\". Attractors are human beings who have awakened and have supernatural powers. Quon is determined to save them all. But a secret organization is hunting them...",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/649aa0e51b33afd92b81b4bf",
         "title": "Towa no Quon 1: The Ephemeral Petals (2011)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "649aa10b1b33afd92b81b4ce",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Action",
-            "Animation",
-            "Science Fiction",
-            "Fantasy"
-        ],
-        "imdbRating": "6.6",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8lGGLnHjXBDglmLK29uJCVdPJ7N.jpg",
-        "releaseDate": "12-08-2011",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8lGGLnHjXBDglmLK29uJCVdPJ7N.jpg",
-        "status": "on",
-        "storyline": "The story follows a boy named Quon and others who suddenly wake up with supernatural powers.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/649aa10b1b33afd92b81b4ce",
-        "title": "Towa no Quon 3: The Complicity of Dreams (2011)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -4129,31 +4154,6 @@
         }
     },
     {
-        "id": "64172373f9c51d37e219f056",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Animation",
-            "Comedy",
-            "Family"
-        ],
-        "imdbRating": "6.1",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2gWiQ4mn85jcXtREVePlVViupeV.jpg",
-        "releaseDate": "18-11-2011",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2gWiQ4mn85jcXtREVePlVViupeV.jpg",
-        "status": "on",
-        "storyline": "Mumble the penguin has a problem: his son Erik, who is reluctant to dance, encounters The Mighty Sven, a penguin who can fly! Things get worse for Mumble when the world is shaken by powerful forces, causing him to brings together the penguin nations and their allies to set things right.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64172373f9c51d37e219f056",
-        "title": "Happy Feet Two (2011)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "64171e4d506802de07f782a8",
         "category": "Animation",
         "director": "Unknown",
@@ -4172,6 +4172,31 @@
         "storyline": "Into the world of the Emperor Penguins, who find their soul mates through song, a penguin is born who cannot sing. But he can tap dance something fierce!",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64171e4d506802de07f782a8",
         "title": "Happy Feet (2006)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "64172373f9c51d37e219f056",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Animation",
+            "Comedy",
+            "Family"
+        ],
+        "imdbRating": "6.1",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2gWiQ4mn85jcXtREVePlVViupeV.jpg",
+        "releaseDate": "18-11-2011",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2gWiQ4mn85jcXtREVePlVViupeV.jpg",
+        "status": "on",
+        "storyline": "Mumble the penguin has a problem: his son Erik, who is reluctant to dance, encounters The Mighty Sven, a penguin who can fly! Things get worse for Mumble when the world is shaken by powerful forces, causing him to brings together the penguin nations and their allies to set things right.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/64172373f9c51d37e219f056",
+        "title": "Happy Feet Two (2011)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -4768,31 +4793,6 @@
         }
     },
     {
-        "id": "639184d54a4c60a44729d8ce",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Animation",
-            "Family",
-            "Adventure"
-        ],
-        "imdbRating": "5.3",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMmMxF6f2OonUrXrHKBLSYAhXly.jpg",
-        "releaseDate": "06-12-2022",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMmMxF6f2OonUrXrHKBLSYAhXly.jpg",
-        "status": "on",
-        "storyline": "Christmas Eve takes a twisty turn when the Boss Baby accidentally swaps places with one of Santa's elves and gets stranded at the North Pole.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/639184d54a4c60a44729d8ce",
-        "title": "The Boss Baby: Christmas Bonus (2022)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "6392332798bac6d8785265bc",
         "category": "Animation",
         "director": "Unknown",
@@ -4811,6 +4811,31 @@
         "storyline": "Not many people know that every house is inhabited by finns. They are furry creatures that appear in human world to take care of a house and keep the hearth. Finnick is a young Finn, who doesn't seem to care about his responsibility of making a home out of the house. He is just making pranks on «his people» and that is the reason why none of the families wanted to stay long in his house. Everything changes when a new family comes to his house, where Finnick's tricks do not work at all, and he meets 13-year old Christine and inexplicable events begin to happen in the city. Finnick and Christine, who are so different, will have to team up and work together to solve the mystery of the events and save the city.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6392332798bac6d8785265bc",
         "title": "Finnick (2022)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "639184d54a4c60a44729d8ce",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Animation",
+            "Family",
+            "Adventure"
+        ],
+        "imdbRating": "5.3",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMmMxF6f2OonUrXrHKBLSYAhXly.jpg",
+        "releaseDate": "06-12-2022",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMmMxF6f2OonUrXrHKBLSYAhXly.jpg",
+        "status": "on",
+        "storyline": "Christmas Eve takes a twisty turn when the Boss Baby accidentally swaps places with one of Santa's elves and gets stranded at the North Pole.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/639184d54a4c60a44729d8ce",
+        "title": "The Boss Baby: Christmas Bonus (2022)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -4867,6 +4892,30 @@
         }
     },
     {
+        "id": "638c434803a45424357a22d9",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "TV Movie",
+            "Animation"
+        ],
+        "imdbRating": "6",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yV05wa4khW51sAqqfzVnHBYNQbn.jpg",
+        "releaseDate": "29-11-2022",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yV05wa4khW51sAqqfzVnHBYNQbn.jpg",
+        "status": "on",
+        "storyline": "The story of how Blizzard (Blizz)—a young reindeer living at the North Pole who has an unusual trait: one antler that is significantly smaller than the other—and his unique group of friends band together to save the future of Christmas.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/638c434803a45424357a22d9",
+        "title": "Reindeer in Here (2022)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "638c436247619446ba287d1a",
         "category": "Animation",
         "director": "Unknown",
@@ -4893,23 +4942,24 @@
         }
     },
     {
-        "id": "638c434803a45424357a22d9",
+        "id": "638a38490f87809439f8ed7b",
         "category": "Animation",
         "director": "Unknown",
         "genre": [
-            "TV Movie",
-            "Animation"
+            "Animation",
+            "Comedy",
+            "Family"
         ],
         "imdbRating": "6",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yV05wa4khW51sAqqfzVnHBYNQbn.jpg",
-        "releaseDate": "29-11-2022",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/yV05wa4khW51sAqqfzVnHBYNQbn.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iW6ixzkrvdrcxk0umiLZMtlSl9L.jpg",
+        "releaseDate": "02-12-2022",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iW6ixzkrvdrcxk0umiLZMtlSl9L.jpg",
         "status": "on",
-        "storyline": "The story of how Blizzard (Blizz)—a young reindeer living at the North Pole who has an unusual trait: one antler that is significantly smaller than the other—and his unique group of friends band together to save the future of Christmas.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/638c434803a45424357a22d9",
-        "title": "Reindeer in Here (2022)",
+        "storyline": "A new school year, his brother Rodrick teases him over and over and over and over again. Will Greg manage to get along with him? Or will a secret ruin everything?",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/638a38490f87809439f8ed7b",
+        "title": "Diary of a Wimpy Kid: Rodrick Rules (2022)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -4936,31 +4986,6 @@
         "storyline": "On a cold Christmas Eve, selfish miser Ebenezer Scrooge has one night left to face his past — and change the future — before time runs out.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6389f1a6ed85a13a84fd0449",
         "title": "Scrooge: A Christmas Carol (2022)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "638a38490f87809439f8ed7b",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Animation",
-            "Comedy",
-            "Family"
-        ],
-        "imdbRating": "6",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iW6ixzkrvdrcxk0umiLZMtlSl9L.jpg",
-        "releaseDate": "02-12-2022",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iW6ixzkrvdrcxk0umiLZMtlSl9L.jpg",
-        "status": "on",
-        "storyline": "A new school year, his brother Rodrick teases him over and over and over and over again. Will Greg manage to get along with him? Or will a secret ruin everything?",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/638a38490f87809439f8ed7b",
-        "title": "Diary of a Wimpy Kid: Rodrick Rules (2022)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -5093,6 +5118,27 @@
         }
     },
     {
+        "id": "6373930c08bc34048b4b34e5",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [],
+        "imdbRating": "7",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://pbs.twimg.com/media/FhGFbXcVEAA6vb9.jpg:large",
+        "releaseDate": "10-11-2022",
+        "sliderUrl": "https://pbs.twimg.com/media/FhGFbXcVEAA6vb9.jpg:large",
+        "status": "on",
+        "storyline": "Motu Patlu go to save Boxer's brother from Modern city from a evil Kungfu Master name Wuhan Gorrila, who has kidnapped this man to get the fourth part of a Map, which will give tell route for the Devil's heart.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6373930c08bc34048b4b34e5",
+        "title": "Motu Patlu And The Terror Of Giant Beasts (2022)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "6373a7ba1a6dd5c90ecada38",
         "category": "Animation",
         "director": "Unknown",
@@ -5112,27 +5158,6 @@
         "storyline": "It’s time to chase that holiday spirit with Tom and Jerry! With magic in the air, Jerry and his nephew, Tuffy, make a snow mouse that miraculously comes to life! To keep their new friend, Larry the snow mouse from melting, Tuffy and Jerry must race him to the fabled Snowman’s Village. In hot pursuit, Tom and devious Dr. Doublevay have their own plans for Larry’s magic.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6373a7ba1a6dd5c90ecada38",
         "title": "Tom and Jerry Snowman's Land (2022)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "6373930c08bc34048b4b34e5",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [],
-        "imdbRating": "7",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://pbs.twimg.com/media/FhGFbXcVEAA6vb9.jpg:large",
-        "releaseDate": "10-11-2022",
-        "sliderUrl": "https://pbs.twimg.com/media/FhGFbXcVEAA6vb9.jpg:large",
-        "status": "on",
-        "storyline": "Motu Patlu go to save Boxer's brother from Modern city from a evil Kungfu Master name Wuhan Gorrila, who has kidnapped this man to get the fourth part of a Map, which will give tell route for the Devil's heart.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6373930c08bc34048b4b34e5",
-        "title": "Motu Patlu And The Terror Of Giant Beasts (2022)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -5858,6 +5883,30 @@
         }
     },
     {
+        "id": "62f69c28a52e0ae7c6125fe1",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Family",
+            "Animation"
+        ],
+        "imdbRating": "6",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lJgiZrEIH3LKEwiZjWmpWDPETrT.jpg",
+        "releaseDate": "12-08-2022",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lJgiZrEIH3LKEwiZjWmpWDPETrT.jpg",
+        "status": "on",
+        "storyline": "The Peanuts gang is nervous about going to a new school, so Lucy starts her own. She soon learns that teaching is tougher than she thought—and that change can be a good thing.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62f69c28a52e0ae7c6125fe1",
+        "title": "Snoopy Presents: Lucy's School (2022)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "62f794c5dfe4ac50435f459e",
         "category": "Animation",
         "director": "Unknown",
@@ -5878,30 +5927,6 @@
         "storyline": "Pil, a little vagabond girl, lives on the streets of the medieval city of Roc-en-Brume, along with her three tame weasels. She survives of food stolen from the castle of the sinister Regent Tristain. One day, to escape his guards, Pil disguises herself as a princess. Thus she embarks upon a mad, delirious adventure, together with Crobar, a big clumsy guard who thinks she's a noble, and Rigolin, a young crackpot jester. Pil is going to have to save Roland, rightful heir to the throne under the curse of a spell. This adventure will turn the entire kingdom upside down, and teach Pil that nobility can be found in all of us.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62f794c5dfe4ac50435f459e",
         "title": "Pil's Adventures (2021)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "62f69c28a52e0ae7c6125fe1",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Family",
-            "Animation"
-        ],
-        "imdbRating": "6",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lJgiZrEIH3LKEwiZjWmpWDPETrT.jpg",
-        "releaseDate": "12-08-2022",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lJgiZrEIH3LKEwiZjWmpWDPETrT.jpg",
-        "status": "on",
-        "storyline": "The Peanuts gang is nervous about going to a new school, so Lucy starts her own. She soon learns that teaching is tougher than she thought—and that change can be a good thing.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62f69c28a52e0ae7c6125fe1",
-        "title": "Snoopy Presents: Lucy's School (2022)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -6162,31 +6187,6 @@
         }
     },
     {
-        "id": "62caa55483c6986f711ac618",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Action",
-            "Romance",
-            "Animation"
-        ],
-        "imdbRating": "7.8",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bAQ8O5Uw6FedtlCbJTutenzPVKd.jpg",
-        "releaseDate": "06-12-2014",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bAQ8O5Uw6FedtlCbJTutenzPVKd.jpg",
-        "status": "on",
-        "storyline": "Two years after the events of the Fourth Great Ninja War, the moon that Hagoromo Otsutsuki created long ago to seal away the Gedo Statue begins to descend towards the world, threatening to become a meteor that would destroy everything on impact. Amidst this crisis, a direct descendant of Kaguya Otsutsuki named Toneri Otsutsuki attempts to kidnap Hinata Hyuga but ends up abducting her younger sister Hanabi. Naruto and his allies now mount a rescue mission before finding themselves embroiled in a final battle to decide the fate of everything.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62caa55483c6986f711ac618",
-        "title": "The Last: Naruto the Movie (2014)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "62caa54f53dcb2e5eb8405ac",
         "category": "Animation",
         "director": "Unknown",
@@ -6205,6 +6205,31 @@
         "storyline": "Demons that once almost destroyed the world, are revived by someone. To prevent the world from being destroyed, the demon has to be sealed and the only one who can do it is the shrine maiden Shion from the country of demons, who has two powers; one is sealing demons and the other is predicting the deaths of humans. This time Naruto's mission is to guard Shion, but she predicts Naruto's death. The only way to escape it, is to get away from Shion, which would leave her unguarded, then the demon, whose only goal is to kill Shion will do so, thus meaning the end of the world. Naruto decides to challenge this \"prediction of death.\"",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62caa54f53dcb2e5eb8405ac",
         "title": "Naruto Shippuden the Movie (2007)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "62caa55483c6986f711ac618",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Action",
+            "Romance",
+            "Animation"
+        ],
+        "imdbRating": "7.8",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bAQ8O5Uw6FedtlCbJTutenzPVKd.jpg",
+        "releaseDate": "06-12-2014",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bAQ8O5Uw6FedtlCbJTutenzPVKd.jpg",
+        "status": "on",
+        "storyline": "Two years after the events of the Fourth Great Ninja War, the moon that Hagoromo Otsutsuki created long ago to seal away the Gedo Statue begins to descend towards the world, threatening to become a meteor that would destroy everything on impact. Amidst this crisis, a direct descendant of Kaguya Otsutsuki named Toneri Otsutsuki attempts to kidnap Hinata Hyuga but ends up abducting her younger sister Hanabi. Naruto and his allies now mount a rescue mission before finding themselves embroiled in a final battle to decide the fate of everything.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62caa55483c6986f711ac618",
+        "title": "The Last: Naruto the Movie (2014)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -6473,6 +6498,32 @@
         }
     },
     {
+        "id": "62829acaf3e7c30ac9cb4151",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Animation",
+            "Comedy",
+            "Adventure",
+            "Family"
+        ],
+        "imdbRating": "6.9",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zzXFM4FKDG7l1ufrAkwQYv2xvnh.jpg",
+        "releaseDate": "28-01-2022",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zzXFM4FKDG7l1ufrAkwQYv2xvnh.jpg",
+        "status": "on",
+        "storyline": "The fearless one-eyed weasel Buck teams up with mischievous possum brothers Crash & Eddie as they head off on a new adventure into Buck's home: The Dinosaur World.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62829acaf3e7c30ac9cb4151",
+        "title": "The Ice Age Adventures of Buck Wild (2022)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "62829ae9e02d24b73c330f84",
         "category": "Animation",
         "director": "Unknown",
@@ -6492,6 +6543,58 @@
         "storyline": "Thirteen-year-old Mei is experiencing the awkwardness of being a teenager with a twist – when she gets too excited, she transforms into a giant red panda.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62829ae9e02d24b73c330f84",
         "title": "Turning Red (2022)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "62829a91d37d11fbacc7f816",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Animation",
+            "Fantasy",
+            "Horror",
+            "Action"
+        ],
+        "imdbRating": "5.8",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kqYDoEb9PxLXM2ccoHInMMJalti.jpg",
+        "releaseDate": "02-05-2022",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kqYDoEb9PxLXM2ccoHInMMJalti.jpg",
+        "status": "on",
+        "storyline": "John Constantine wakes up in the eerie House of Mystery with no recollection of how he got there. Fortunately, Zatanna and his friends are all there. Unfortunately, they have a bad habit of turning into demons and ripping him to shreds, over and over again!",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62829a91d37d11fbacc7f816",
+        "title": "Constantine: The House of Mystery (2022)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "62829a801e8484b6d040042d",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Animation",
+            "Family",
+            "Comedy",
+            "Fantasy"
+        ],
+        "imdbRating": "8.1",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lnPf6hzANL6pVQTxUlsNYSuhT5l.jpg",
+        "releaseDate": "15-01-2021",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lnPf6hzANL6pVQTxUlsNYSuhT5l.jpg",
+        "status": "on",
+        "storyline": "Determined teen Din is longing to reconnect with his childhood best friend when he meets a wish-granting dragon who shows him the magic of possibilities.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62829a801e8484b6d040042d",
+        "title": "Wish Dragon (2021)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -6526,58 +6629,6 @@
         }
     },
     {
-        "id": "62829acaf3e7c30ac9cb4151",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Animation",
-            "Comedy",
-            "Adventure",
-            "Family"
-        ],
-        "imdbRating": "6.9",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zzXFM4FKDG7l1ufrAkwQYv2xvnh.jpg",
-        "releaseDate": "28-01-2022",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zzXFM4FKDG7l1ufrAkwQYv2xvnh.jpg",
-        "status": "on",
-        "storyline": "The fearless one-eyed weasel Buck teams up with mischievous possum brothers Crash & Eddie as they head off on a new adventure into Buck's home: The Dinosaur World.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62829acaf3e7c30ac9cb4151",
-        "title": "The Ice Age Adventures of Buck Wild (2022)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "62829a91d37d11fbacc7f816",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Animation",
-            "Fantasy",
-            "Horror",
-            "Action"
-        ],
-        "imdbRating": "5.8",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kqYDoEb9PxLXM2ccoHInMMJalti.jpg",
-        "releaseDate": "02-05-2022",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/kqYDoEb9PxLXM2ccoHInMMJalti.jpg",
-        "status": "on",
-        "storyline": "John Constantine wakes up in the eerie House of Mystery with no recollection of how he got there. Fortunately, Zatanna and his friends are all there. Unfortunately, they have a bad habit of turning into demons and ripping him to shreds, over and over again!",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62829a91d37d11fbacc7f816",
-        "title": "Constantine: The House of Mystery (2022)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "62829a6e58abf5aa23f4ed5e",
         "category": "Animation",
         "director": "Unknown",
@@ -6605,32 +6656,6 @@
         }
     },
     {
-        "id": "62829a801e8484b6d040042d",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Animation",
-            "Family",
-            "Comedy",
-            "Fantasy"
-        ],
-        "imdbRating": "8.1",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lnPf6hzANL6pVQTxUlsNYSuhT5l.jpg",
-        "releaseDate": "15-01-2021",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lnPf6hzANL6pVQTxUlsNYSuhT5l.jpg",
-        "status": "on",
-        "storyline": "Determined teen Din is longing to reconnect with his childhood best friend when he meets a wish-granting dragon who shows him the magic of possibilities.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62829a801e8484b6d040042d",
-        "title": "Wish Dragon (2021)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "62829a3e1e8484b6d040041c",
         "category": "Animation",
         "director": "Unknown",
@@ -6649,32 +6674,6 @@
         "storyline": "Tom the cat and Jerry the mouse get kicked out of their home and relocate to a fancy New York hotel, where a scrappy employee named Kayla will lose her job if she can’t evict Jerry before a high-class wedding at the hotel. Her solution? Hiring Tom to get rid of the pesky mouse.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62829a3e1e8484b6d040041c",
         "title": "Tom & Jerry (2021)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "62829a183be21a4cbc5b186a",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Animation",
-            "Adventure",
-            "Comedy",
-            "Family"
-        ],
-        "imdbRating": "7.1",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ld7YB9vBRp1GM1DT3KmFWSmtBPB.jpg",
-        "releaseDate": "01-10-2021",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ld7YB9vBRp1GM1DT3KmFWSmtBPB.jpg",
-        "status": "on",
-        "storyline": "The Addams get tangled up in more wacky adventures and find themselves involved in hilarious run-ins with all sorts of unsuspecting characters.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62829a183be21a4cbc5b186a",
-        "title": "The Addams Family 2 (2021)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -6708,24 +6707,25 @@
         }
     },
     {
-        "id": "628299efd37d11fbacc7f776",
+        "id": "62829a183be21a4cbc5b186a",
         "category": "Animation",
         "director": "Unknown",
         "genre": [
-            "Family",
+            "Animation",
+            "Adventure",
             "Comedy",
-            "Animation"
+            "Family"
         ],
-        "imdbRating": "6.9",
+        "imdbRating": "7.1",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fL7rh6Mzx87MbVl2aI4sYtxfhO5.jpg",
-        "releaseDate": "15-12-2021",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fL7rh6Mzx87MbVl2aI4sYtxfhO5.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ld7YB9vBRp1GM1DT3KmFWSmtBPB.jpg",
+        "releaseDate": "01-10-2021",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ld7YB9vBRp1GM1DT3KmFWSmtBPB.jpg",
         "status": "on",
-        "storyline": "In a world where monster wrestling is a global sport and monsters are superstar athletes, teenage Winnie seeks to follow in her father’s footsteps by coaching a loveable underdog monster into a champion.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/628299efd37d11fbacc7f776",
-        "title": "Rumble (2021)",
+        "storyline": "The Addams get tangled up in more wacky adventures and find themselves involved in hilarious run-ins with all sorts of unsuspecting characters.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62829a183be21a4cbc5b186a",
+        "title": "The Addams Family 2 (2021)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -6752,6 +6752,31 @@
         "storyline": "Buster and his new cast now have their sights set on debuting a new show at the Crystal Tower Theater in glamorous Redshore City. But with no connections, he and his singers must sneak into the Crystal Entertainment offices, run by the ruthless wolf mogul Jimmy Crystal, where the gang pitches the ridiculous idea of casting the lion rock legend Clay Calloway in their show. Buster must embark on a quest to find the now-isolated Clay and persuade him to return to the stage.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62829a04f3e7c30ac9cb40c6",
         "title": "Sing 2 (2021)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "628299efd37d11fbacc7f776",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Family",
+            "Comedy",
+            "Animation"
+        ],
+        "imdbRating": "6.9",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fL7rh6Mzx87MbVl2aI4sYtxfhO5.jpg",
+        "releaseDate": "15-12-2021",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fL7rh6Mzx87MbVl2aI4sYtxfhO5.jpg",
+        "status": "on",
+        "storyline": "In a world where monster wrestling is a global sport and monsters are superstar athletes, teenage Winnie seeks to follow in her father’s footsteps by coaching a loveable underdog monster into a champion.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/628299efd37d11fbacc7f776",
+        "title": "Rumble (2021)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -6864,32 +6889,6 @@
         }
     },
     {
-        "id": "6282998ff3e7c30ac9cb3f95",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Animation",
-            "Comedy",
-            "Family",
-            "Fantasy"
-        ],
-        "imdbRating": "7.7",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4j0PNHkMr5ax3IA8tjtxcmPU3QT.jpg",
-        "releaseDate": "24-11-2021",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4j0PNHkMr5ax3IA8tjtxcmPU3QT.jpg",
-        "status": "on",
-        "storyline": "The tale of an extraordinary family, the Madrigals, who live hidden in the mountains of Colombia, in a magical house, in a vibrant town, in a wondrous, charmed place called an Encanto. The magic of the Encanto has blessed every child in the family with a unique gift from super strength to the power to heal—every child except one, Mirabel. But when she discovers that the magic surrounding the Encanto is in danger, Mirabel decides that she, the only ordinary Madrigal, might just be her exceptional family's last hope.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6282998ff3e7c30ac9cb3f95",
-        "title": "Encanto (2021)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "6282997e58abf5aa23f4ebcb",
         "category": "Animation",
         "director": "Unknown",
@@ -6939,26 +6938,25 @@
         }
     },
     {
-        "id": "6282996e1e8484b6d040024f",
+        "id": "6282998ff3e7c30ac9cb3f95",
         "category": "Animation",
         "director": "Unknown",
         "genre": [
             "Animation",
-            "Family",
-            "Adventure",
             "Comedy",
-            "Science Fiction"
+            "Family",
+            "Fantasy"
         ],
-        "imdbRating": "6.7",
+        "imdbRating": "7.7",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zyzJSI7UZZzz5Toj10rYGF5689z.jpg",
-        "releaseDate": "17-11-2020",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zyzJSI7UZZzz5Toj10rYGF5689z.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4j0PNHkMr5ax3IA8tjtxcmPU3QT.jpg",
+        "releaseDate": "24-11-2021",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/4j0PNHkMr5ax3IA8tjtxcmPU3QT.jpg",
         "status": "on",
-        "storyline": "As her friends prep for a Life Day holiday celebration, Rey journeys with BB-8 on a quest to gain a deeper knowledge of the Force at a mysterious Jedi Temple. There, she embarks on a cross-timeline adventure through beloved moments in Star Wars history, coming into contact with iconic heroes and villains from all eras of the saga. But will she make it back in time for the Life Day feast?",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6282996e1e8484b6d040024f",
-        "title": "The Lego Star Wars Holiday Special (2020)",
+        "storyline": "The tale of an extraordinary family, the Madrigals, who live hidden in the mountains of Colombia, in a magical house, in a vibrant town, in a wondrous, charmed place called an Encanto. The magic of the Encanto has blessed every child in the family with a unique gift from super strength to the power to heal—every child except one, Mirabel. But when she discovers that the magic surrounding the Encanto is in danger, Mirabel decides that she, the only ordinary Madrigal, might just be her exceptional family's last hope.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6282998ff3e7c30ac9cb3f95",
+        "title": "Encanto (2021)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -6991,27 +6989,26 @@
         }
     },
     {
-        "id": "62829909d37d11fbacc7f553",
+        "id": "6282996e1e8484b6d040024f",
         "category": "Animation",
         "director": "Unknown",
         "genre": [
             "Animation",
-            "Action",
+            "Family",
             "Adventure",
-            "Drama",
-            "Fantasy",
-            "Family"
+            "Comedy",
+            "Science Fiction"
         ],
-        "imdbRating": "8.3",
+        "imdbRating": "6.7",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/p6CppgOnIXtpG7TI5SuNv5QQHbo.jpg",
-        "releaseDate": "03-10-2020",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/p6CppgOnIXtpG7TI5SuNv5QQHbo.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zyzJSI7UZZzz5Toj10rYGF5689z.jpg",
+        "releaseDate": "17-11-2020",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zyzJSI7UZZzz5Toj10rYGF5689z.jpg",
         "status": "on",
-        "storyline": "Mulan grew up in a martial arts family, has a dream to become a female warrior in the Kingdom. By forced to join the army in her father’s stead, she finds a way to express herself. However, during a mission that she was supposed to assassinate the Crown prince of a hostile kingdom, she never knows that this decision changed her life entirely. They fell in love. From then on, she has a new goal, not to fight for her achievement but to bring peace for the people of both countries. In the end, she triumphed over the villain and also understood the true meaning of being a warrior.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62829909d37d11fbacc7f553",
-        "title": "Kung Fu Mulan (2020)",
+        "storyline": "As her friends prep for a Life Day holiday celebration, Rey journeys with BB-8 on a quest to gain a deeper knowledge of the Force at a mysterious Jedi Temple. There, she embarks on a cross-timeline adventure through beloved moments in Star Wars history, coming into contact with iconic heroes and villains from all eras of the saga. But will she make it back in time for the Life Day feast?",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6282996e1e8484b6d040024f",
+        "title": "The Lego Star Wars Holiday Special (2020)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -7038,6 +7035,59 @@
         "storyline": "An unlikely trio of heroes – a dragon, a boy and a forest brownie – embark on an epic adventure to find the “Rim of Heaven” - the mythological safe haven for all dragons.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/628298f6f3e7c30ac9cb3e4f",
         "title": "Dragon Rider (2020)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "628298e558abf5aa23f4ea6b",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Animation",
+            "Adventure",
+            "Family"
+        ],
+        "imdbRating": "6.8",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eL5aoMBp698UjSi786LA3JIF7qB.jpg",
+        "releaseDate": "25-12-2018",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eL5aoMBp698UjSi786LA3JIF7qB.jpg",
+        "status": "on",
+        "storyline": "The troll prince Trym has only two days to save his father, King Grom, who has turned to stone and had his tail stolen by the evil presence in the forest.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/628298e558abf5aa23f4ea6b",
+        "title": "Troll: The Tale of a Tail (2018)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "62829909d37d11fbacc7f553",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Animation",
+            "Action",
+            "Adventure",
+            "Drama",
+            "Fantasy",
+            "Family"
+        ],
+        "imdbRating": "8.3",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/p6CppgOnIXtpG7TI5SuNv5QQHbo.jpg",
+        "releaseDate": "03-10-2020",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/p6CppgOnIXtpG7TI5SuNv5QQHbo.jpg",
+        "status": "on",
+        "storyline": "Mulan grew up in a martial arts family, has a dream to become a female warrior in the Kingdom. By forced to join the army in her father’s stead, she finds a way to express herself. However, during a mission that she was supposed to assassinate the Crown prince of a hostile kingdom, she never knows that this decision changed her life entirely. They fell in love. From then on, she has a new goal, not to fight for her achievement but to bring peace for the people of both countries. In the end, she triumphed over the villain and also understood the true meaning of being a warrior.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62829909d37d11fbacc7f553",
+        "title": "Kung Fu Mulan (2020)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -7098,31 +7148,6 @@
         }
     },
     {
-        "id": "628298e558abf5aa23f4ea6b",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Animation",
-            "Adventure",
-            "Family"
-        ],
-        "imdbRating": "6.8",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eL5aoMBp698UjSi786LA3JIF7qB.jpg",
-        "releaseDate": "25-12-2018",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eL5aoMBp698UjSi786LA3JIF7qB.jpg",
-        "status": "on",
-        "storyline": "The troll prince Trym has only two days to save his father, King Grom, who has turned to stone and had his tail stolen by the evil presence in the forest.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/628298e558abf5aa23f4ea6b",
-        "title": "Troll: The Tale of a Tail (2018)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
         "id": "628298931e8484b6d0400078",
         "category": "Animation",
         "director": "Unknown",
@@ -7150,25 +7175,25 @@
         }
     },
     {
-        "id": "62829843e02d24b73c330a80",
+        "id": "62829883e02d24b73c330b0e",
         "category": "Animation",
         "director": "Unknown",
         "genre": [
-            "Family",
-            "Adventure",
             "Animation",
-            "Drama"
+            "Family",
+            "Science Fiction",
+            "Fantasy"
         ],
-        "imdbRating": "7.4",
+        "imdbRating": "7.3",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/a0Syo09bmNJgehjfeVL6meR9Mjh.jpg",
-        "releaseDate": "18-06-1999",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/a0Syo09bmNJgehjfeVL6meR9Mjh.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jArnRnllnxbvE2CEV8jc2hhwweS.jpg",
+        "releaseDate": "08-08-2014",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jArnRnllnxbvE2CEV8jc2hhwweS.jpg",
         "status": "on",
-        "storyline": "Tarzan was a small orphan who was raised by an ape named Kala since he was a child. He believed that this was his family, but on an expedition Jane Porter is rescued by Tarzan. He then finds out that he's human. Now Tarzan must make the decision as to which family he should belong to...",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62829843e02d24b73c330a80",
-        "title": "Tarzan (1999)",
+        "storyline": "In the suburbs of Tokyo some time ago, there lived a clumsy boy about 10 years old. There appeared in front of him named Sewashi, Nobita's descendant of four generations later from the 22nd century, and Doraemon, a 22nd century cat-type caretaker robot who helps people with its secret gadgets. Sewashi claims that his family is suffering from the debts Nobita made even to his generation, so in order to change this disastrous future, he brought along Doraemon as Nobita's caretaker to bring happiness to his future, although Doraemon is not happy about this. And so Sewashi installed an accomplishment program into Doraemon forcing him to take care of Nobita. Unless he makes Nobita happy, Doraemon can no longer go back to the 22nd century. This is how the life of Doraemon and Nobita begins. Will Doraemon succeed this mission and return to the 22nd century?",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62829883e02d24b73c330b0e",
+        "title": "Stand by Me Doraemon (2014)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -7203,49 +7228,25 @@
         }
     },
     {
-        "id": "62829883e02d24b73c330b0e",
+        "id": "62829843e02d24b73c330a80",
         "category": "Animation",
         "director": "Unknown",
         "genre": [
-            "Animation",
             "Family",
-            "Science Fiction",
-            "Fantasy"
-        ],
-        "imdbRating": "7.3",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jArnRnllnxbvE2CEV8jc2hhwweS.jpg",
-        "releaseDate": "08-08-2014",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jArnRnllnxbvE2CEV8jc2hhwweS.jpg",
-        "status": "on",
-        "storyline": "In the suburbs of Tokyo some time ago, there lived a clumsy boy about 10 years old. There appeared in front of him named Sewashi, Nobita's descendant of four generations later from the 22nd century, and Doraemon, a 22nd century cat-type caretaker robot who helps people with its secret gadgets. Sewashi claims that his family is suffering from the debts Nobita made even to his generation, so in order to change this disastrous future, he brought along Doraemon as Nobita's caretaker to bring happiness to his future, although Doraemon is not happy about this. And so Sewashi installed an accomplishment program into Doraemon forcing him to take care of Nobita. Unless he makes Nobita happy, Doraemon can no longer go back to the 22nd century. This is how the life of Doraemon and Nobita begins. Will Doraemon succeed this mission and return to the 22nd century?",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62829883e02d24b73c330b0e",
-        "title": "Stand by Me Doraemon (2014)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "6282981e58abf5aa23f4e8ee",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
+            "Adventure",
             "Animation",
-            "Family"
+            "Drama"
         ],
-        "imdbRating": "6.9",
+        "imdbRating": "7.4",
         "imdbVotes": 0,
         "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mtqqD00vB4PGRt20gWtGqFhrkd0.jpg",
-        "releaseDate": "25-05-2011",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mtqqD00vB4PGRt20gWtGqFhrkd0.jpg",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/a0Syo09bmNJgehjfeVL6meR9Mjh.jpg",
+        "releaseDate": "18-06-1999",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/a0Syo09bmNJgehjfeVL6meR9Mjh.jpg",
         "status": "on",
-        "storyline": "Po is now living his dream as The Dragon Warrior, protecting the Valley of Peace alongside his friends and fellow kung fu masters, The Furious Five - Tigress, Crane, Mantis, Viper and Monkey. But Po’s new life of awesomeness is threatened by the emergence of a formidable villain, who plans to use a secret, unstoppable weapon to conquer China and destroy kung fu. It is up to Po and The Furious Five to journey across China to face this threat and vanquish it. But how can Po stop a weapon that can stop kung fu? He must look to his past and uncover the secrets of his mysterious origins; only then will he be able to unlock the strength he needs to succeed.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6282981e58abf5aa23f4e8ee",
-        "title": "Kung Fu Panda 2 (2011)",
+        "storyline": "Tarzan was a small orphan who was raised by an ape named Kala since he was a child. He believed that this was his family, but on an expedition Jane Porter is rescued by Tarzan. He then finds out that he's human. Now Tarzan must make the decision as to which family he should belong to...",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/62829843e02d24b73c330a80",
+        "title": "Tarzan (1999)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
@@ -7280,6 +7281,56 @@
         }
     },
     {
+        "id": "628297fe1e8484b6d03fff6f",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Action",
+            "Adventure",
+            "Animation",
+            "Family"
+        ],
+        "imdbRating": "7.7",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg",
+        "releaseDate": "27-10-2004",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg",
+        "status": "on",
+        "storyline": "Bob Parr has given up his superhero days to log in time as an insurance adjuster and raise his three children with his formerly heroic wife in suburbia. But when he receives a mysterious assignment, it's time to get back into costume.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/628297fe1e8484b6d03fff6f",
+        "title": "The Incredibles (2004)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
+        "id": "6282981e58abf5aa23f4e8ee",
+        "category": "Animation",
+        "director": "Unknown",
+        "genre": [
+            "Animation",
+            "Family"
+        ],
+        "imdbRating": "6.9",
+        "imdbVotes": 0,
+        "language": "Unknown",
+        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mtqqD00vB4PGRt20gWtGqFhrkd0.jpg",
+        "releaseDate": "25-05-2011",
+        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mtqqD00vB4PGRt20gWtGqFhrkd0.jpg",
+        "status": "on",
+        "storyline": "Po is now living his dream as The Dragon Warrior, protecting the Valley of Peace alongside his friends and fellow kung fu masters, The Furious Five - Tigress, Crane, Mantis, Viper and Monkey. But Po’s new life of awesomeness is threatened by the emergence of a formidable villain, who plans to use a secret, unstoppable weapon to conquer China and destroy kung fu. It is up to Po and The Furious Five to journey across China to face this threat and vanquish it. But how can Po stop a weapon that can stop kung fu? He must look to his past and uncover the secrets of his mysterious origins; only then will he be able to unlock the strength he needs to succeed.",
+        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6282981e58abf5aa23f4e8ee",
+        "title": "Kung Fu Panda 2 (2011)",
+        "headers": {
+            "referer": "https://m.mymoviebazar.net/",
+            "origin": "",
+            "user_agent": ""
+        }
+    },
+    {
         "id": "6282980ff3e7c30ac9cb3c56",
         "category": "Animation",
         "director": "Unknown",
@@ -7300,32 +7351,6 @@
         "storyline": "When the Valley of Peace is threatened, lazy Po the panda discovers his destiny as the \"chosen one\" and trains to become a kung fu hero, but transforming the unsleek slacker into a brave warrior won't be easy. It's up to Master Shifu and the Furious Five -- Tigress, Crane, Mantis, Viper and Monkey -- to give it a try.",
         "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/6282980ff3e7c30ac9cb3c56",
         "title": "Kung Fu Panda (2008)",
-        "headers": {
-            "referer": "https://m.mymoviebazar.net/",
-            "origin": "",
-            "user_agent": ""
-        }
-    },
-    {
-        "id": "628297fe1e8484b6d03fff6f",
-        "category": "Animation",
-        "director": "Unknown",
-        "genre": [
-            "Action",
-            "Adventure",
-            "Animation",
-            "Family"
-        ],
-        "imdbRating": "7.7",
-        "imdbVotes": 0,
-        "language": "Unknown",
-        "posterUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg",
-        "releaseDate": "27-10-2004",
-        "sliderUrl": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg",
-        "status": "on",
-        "storyline": "Bob Parr has given up his superhero days to log in time as an insurance adjuster and raise his three children with his formerly heroic wife in suburbia. But when he receives a mysterious assignment, it's time to get back into costume.",
-        "streamUrl": "https://m.mymoviebazar.net/api/movies/watch/628297fe1e8484b6d03fff6f",
-        "title": "The Incredibles (2004)",
         "headers": {
             "referer": "https://m.mymoviebazar.net/",
             "origin": "",
